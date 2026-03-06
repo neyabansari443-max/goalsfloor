@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 35 24% 95%;
+    --foreground: 222 24% 14%;
+    --gold-border-rgb: 212, 175, 55;
+    --gold-ambient-1: rgba(212, 175, 55, 0.08);
+    --gold-ambient-2: rgba(212, 175, 55, 0.05);
+    --gold-ambient-3: rgba(212, 175, 55, 0.04);
+  }
+
+  .dark {
+    --background: 0 0% 4%;
+    --foreground: 0 0% 96%;
+    --gold-ambient-1: rgba(212, 175, 55, 0.12);
+    --gold-ambient-2: rgba(212, 175, 55, 0.08);
+    --gold-ambient-3: rgba(212, 175, 55, 0.06);
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    background-image:
+      radial-gradient(circle at 12% 8%, var(--gold-ambient-1), transparent 38%),
+      radial-gradient(circle at 88% 18%, var(--gold-ambient-2), transparent 34%),
+      radial-gradient(circle at 50% 92%, var(--gold-ambient-3), transparent 40%);
+    background-attachment: fixed;
+  }
+
+  /* Force a consistent luxe golden border tone across all bordered UI blocks */
+  .border,
+  [class^="border-"],
+  [class*=" border-"] {
+    border-color: rgba(var(--gold-border-rgb), 0.55) !important;
+  }
+
+  [class^="divide-"] > :not([hidden]) ~ :not([hidden]),
+  [class*=" divide-"] > :not([hidden]) ~ :not([hidden]) {
+    border-color: rgba(var(--gold-border-rgb), 0.45) !important;
+  }
+}
+
+@media (min-width: 768px) {
+  .desktop-scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .desktop-scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
