@@ -63,8 +63,8 @@ export default function ContactPage() {
             Array.from({ length: 24 }, (_, index) => ({
                 id: index,
                 left: `${(index * 37) % 100}%`,
-                delay: (index % 8) * 0.08,
-                duration: 1.6 + (index % 5) * 0.15,
+                delay: Math.min((index % 8) * 0.08, 0.12),
+                duration: Math.min(0.5 + (index % 5) * 0.15, 0.5),
             })),
         []
     );
@@ -124,19 +124,37 @@ export default function ContactPage() {
     return (
         <main className="min-h-screen pt-24 sm:pt-28 md:pt-32 pb-12 sm:pb-16 bg-background">
             <section className="max-w-7xl mx-auto px-4 sm:px-6">
-                <div className="overflow-hidden rounded-3xl border border-black/10 dark:border-white/10 grid grid-cols-1 lg:grid-cols-2">
+                <motion.div
+                    initial={{ opacity: 0, y: 18 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true, amount: 0.2 }}
+                    transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+                    className="overflow-hidden rounded-3xl border border-black/10 dark:border-white/10 grid grid-cols-1 lg:grid-cols-2"
+                >
                     <div className="bg-white dark:bg-zinc-900 text-zinc-900 dark:text-white p-7 sm:p-10 lg:p-12 flex flex-col justify-between relative">
                         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(212,175,55,0.16),transparent_40%)] pointer-events-none" />
 
-                        <div className="relative z-10">
+                        <motion.div
+                            initial={{ opacity: 0, y: 16 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true, amount: 0.25 }}
+                            transition={{ duration: 0.6, delay: 0.12 }}
+                            className="relative z-10"
+                        >
                             <p className="text-accent uppercase tracking-[0.2em] text-xs sm:text-sm mb-4">Contact Goals Floors</p>
                             <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl leading-tight mb-4">Get in Touch</h1>
                             <p className="text-zinc-700 dark:text-white/75 text-sm sm:text-base max-w-md">
                                 Share your project goals and our team will help you with material recommendations, timeline, and execution planning.
                             </p>
-                        </div>
+                        </motion.div>
 
-                        <div className="relative z-10 mt-10 space-y-5">
+                        <motion.div
+                            initial={{ opacity: 0, y: 16 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true, amount: 0.25 }}
+                            transition={{ duration: 0.6, delay: 0.12 }}
+                            className="relative z-10 mt-10 space-y-5"
+                        >
                             <div className="flex items-start gap-3">
                                 <span className="w-10 h-10 rounded-full bg-black/5 dark:bg-white/10 border border-black/10 dark:border-white/15 flex items-center justify-center text-accent">
                                     <Phone size={18} />
@@ -170,9 +188,15 @@ export default function ContactPage() {
                                     <p className="text-zinc-900 dark:text-white/90">{CONTACT_INFO.address}</p>
                                 </div>
                             </div>
-                        </div>
+                        </motion.div>
 
-                        <div className="relative z-10 mt-10 rounded-2xl border border-accent/35 bg-black/[0.03] dark:bg-black/25 p-3 sm:p-4">
+                        <motion.div
+                            initial={{ opacity: 0, y: 16 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true, amount: 0.25 }}
+                            transition={{ duration: 0.6, delay: 0.12 }}
+                            className="relative z-10 mt-10 rounded-2xl border border-accent/35 bg-black/[0.03] dark:bg-black/25 p-3 sm:p-4"
+                        >
                             <a
                                 href={googleMapsUrl}
                                 target="_blank"
@@ -193,10 +217,16 @@ export default function ContactPage() {
                                     <p className="text-white text-xs sm:text-sm">Goals Floors • Gurugram</p>
                                 </div>
                             </a>
-                        </div>
+                        </motion.div>
                     </div>
 
-                    <div className="bg-zinc-50 dark:bg-zinc-950 p-7 sm:p-10 lg:p-12">
+                    <motion.div
+                        initial={{ opacity: 0, y: 16 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true, amount: 0.25 }}
+                        transition={{ duration: 0.6, delay: 0.12 }}
+                        className="bg-zinc-50 dark:bg-zinc-950 p-7 sm:p-10 lg:p-12"
+                    >
                         {!isSuccess ? (
                             <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-5">
                                 <div>
@@ -325,7 +355,7 @@ export default function ContactPage() {
                                             duration: piece.duration,
                                             delay: piece.delay,
                                             repeat: Infinity,
-                                            repeatDelay: 1,
+                                            repeatDelay: 0.15,
                                             ease: "easeOut",
                                         }}
                                         className="absolute top-2 w-2 h-2 rounded-full bg-accent"
@@ -355,8 +385,8 @@ export default function ContactPage() {
                                 </div>
                             </div>
                         )}
-                    </div>
-                </div>
+                    </motion.div>
+                </motion.div>
             </section>
         </main>
     );

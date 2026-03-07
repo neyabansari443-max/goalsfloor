@@ -16,7 +16,7 @@ export default function AboutLayered() {
                         initial={{ opacity: 0, y: 50 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true, margin: "-100px" }}
-                        transition={{ duration: 0.8, ease: "easeOut" }}
+                        transition={{ duration: 0.6, ease: "easeOut" }}
                         className="absolute left-0 md:left-8 top-0 w-[80%] md:w-[70%] h-[85%] rounded-lg overflow-hidden shadow-2xl bg-white/5"
                     >
                         <Image
@@ -34,7 +34,7 @@ export default function AboutLayered() {
                         initial={{ opacity: 0, x: 50, y: 30 }}
                         whileInView={{ opacity: 1, x: 0, y: 0 }}
                         viewport={{ once: true, margin: "-100px" }}
-                        transition={{ duration: 0.8, delay: 0.3, ease: "easeOut" }}
+                        transition={{ duration: 0.6, delay: 0.12, ease: "easeOut" }}
                         // Apply parallax effect on hover
                         whileHover={{ y: -10 }}
                         className="absolute right-0 bottom-0 md:-bottom-8 w-[60%] md:w-[50%] aspect-square rounded-lg overflow-hidden shadow-2xl border-4 md:border-8 border-background bg-white/5 z-10"
@@ -52,7 +52,7 @@ export default function AboutLayered() {
                         initial={{ opacity: 0, scale: 0 }}
                         whileInView={{ opacity: 1, scale: 1 }}
                         viewport={{ once: true }}
-                        transition={{ duration: 0.6, delay: 0.6 }}
+                        transition={{ duration: 0.6, delay: 0.12 }}
                         className="absolute top-10 right-10 w-24 h-24 border border-accent/30 rounded-full -z-10"
                     />
 
@@ -64,7 +64,7 @@ export default function AboutLayered() {
                         initial={{ opacity: 0, x: 30 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true, margin: "-100px" }}
-                        transition={{ duration: 0.8 }}
+                        transition={{ duration: 0.6 }}
                     >
                         <span className="block text-accent text-sm font-medium tracking-widest uppercase mb-4">
                             Our Vision

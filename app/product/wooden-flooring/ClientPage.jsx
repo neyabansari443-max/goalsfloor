@@ -90,7 +90,7 @@ export default function WoodenFlooringPage() {
                         initial={{ opacity: 0, y: 24 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: false, amount: 0.3 }}
-                        transition={{ duration: 0.78, ease: [0.22, 1, 0.36, 1] }}
+                        transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                         className="lg:col-span-7 relative rounded-[2.4rem] overflow-hidden border-2 border-accent/60 min-h-[380px]"
                     >
                         <Image src={imageSet[0]} alt="Premium wooden flooring hero view" fill className="object-cover" sizes="(max-width: 1024px) 100vw, 58vw" priority />
@@ -109,7 +109,7 @@ export default function WoodenFlooringPage() {
                             initial={{ opacity: 0, x: 18 }}
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: false, amount: 0.35 }}
-                            transition={{ duration: 0.7, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
+                            transition={{ duration: 0.6, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
                             className="col-span-2 sm:col-span-1 relative rounded-[2rem] sm:rounded-[2.2rem] overflow-hidden border-2 border-accent/60 min-h-[190px] sm:min-h-[260px]"
                         >
                             <Image src={imageSet[1]} alt="Walnut texture wooden floor" fill className="object-cover" sizes="(max-width: 640px) 100vw, 24vw" />
@@ -120,7 +120,7 @@ export default function WoodenFlooringPage() {
                             initial={{ opacity: 0, x: 18 }}
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: false, amount: 0.35 }}
-                            transition={{ duration: 0.7, delay: 0.16, ease: [0.22, 1, 0.36, 1] }}
+                            transition={{ duration: 0.6, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
                             className="col-span-2 sm:col-span-1 relative rounded-full overflow-hidden border-2 border-accent/60 min-h-[190px] sm:min-h-[260px]"
                         >
                             <Image src={imageSet[2]} alt="Installed laminate flooring room" fill className="object-cover" sizes="(max-width: 640px) 100vw, 24vw" />
@@ -130,7 +130,7 @@ export default function WoodenFlooringPage() {
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: false, amount: 0.35 }}
-                            transition={{ duration: 0.7, delay: 0.24, ease: [0.22, 1, 0.36, 1] }}
+                            transition={{ duration: 0.6, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
                             className="col-span-2 relative rounded-[2rem] overflow-hidden border-2 border-accent/60 min-h-[170px]"
                         >
                             <Image src={imageSet[3]} alt="Majestic wooden flooring closeup" fill className="object-cover" sizes="(max-width: 640px) 100vw, 34vw" />
@@ -144,7 +144,7 @@ export default function WoodenFlooringPage() {
                     initial={{ opacity: 0, y: 22 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: false, amount: 0.25 }}
-                    transition={{ duration: 0.72, ease: [0.22, 1, 0.36, 1] }}
+                    transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                     className="rounded-[2rem] border border-accent/60 p-6 md:p-8 bg-white/60 dark:bg-black/20 backdrop-blur"
                 >
                     <h2 className="text-3xl md:text-4xl font-serif mb-5">The Collection</h2>
@@ -162,7 +162,7 @@ export default function WoodenFlooringPage() {
                                 initial={{ opacity: 0, y: 14 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: false, amount: 0.45 }}
-                                transition={{ duration: 0.55, delay: index * 0.08, ease: [0.22, 1, 0.36, 1] }}
+                                transition={{ duration: 0.6, delay: Math.min(index * 0.08, 0.12), ease: [0.22, 1, 0.36, 1] }}
                                 className={`relative border-2 border-accent/60 overflow-hidden ${index === 1 ? "rounded-full aspect-square" : "rounded-[1.4rem] aspect-[4/3]"}`}
                             >
                                 <Image src={src} alt={`Wooden flooring inline image ${index + 1}`} fill className="object-cover" sizes="(max-width: 1024px) 50vw, 18vw" />
@@ -175,7 +175,7 @@ export default function WoodenFlooringPage() {
                     initial={{ opacity: 0, y: 22 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: false, amount: 0.25 }}
-                    transition={{ duration: 0.72, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+                    transition={{ duration: 0.6, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
                     className="rounded-[2rem] border border-accent/60 p-6 md:p-8 bg-white/60 dark:bg-black/20 backdrop-blur"
                 >
                     <h2 className="text-3xl md:text-4xl font-serif mb-6">Why Choose {data.name}</h2>
@@ -186,7 +186,7 @@ export default function WoodenFlooringPage() {
                                 initial={{ opacity: 0, x: 14 }}
                                 whileInView={{ opacity: 1, x: 0 }}
                                 viewport={{ once: false, amount: 0.45 }}
-                                transition={{ duration: 0.5, delay: index * 0.08, ease: [0.22, 1, 0.36, 1] }}
+                                transition={{ duration: 0.6, delay: Math.min(index * 0.08, 0.12), ease: [0.22, 1, 0.36, 1] }}
                                 className="rounded-2xl border border-accent/60 p-4 bg-background/60 dark:bg-black/10"
                             >
                                 <div className="flex items-start gap-3">
@@ -208,7 +208,7 @@ export default function WoodenFlooringPage() {
                 initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: false, amount: 0.25 }}
-                transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
+                transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                 className="relative z-10 mt-12"
             >
                 <div className="rounded-[2.2rem] border border-accent/60 p-4 sm:p-6 bg-white/60 dark:bg-black/20 backdrop-blur">
@@ -236,7 +236,7 @@ export default function WoodenFlooringPage() {
                     initial={{ opacity: 0, y: 22 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: false, amount: 0.25 }}
-                    transition={{ duration: 0.72, ease: [0.22, 1, 0.36, 1] }}
+                    transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                     className="rounded-[2rem] border border-accent/60 p-6 md:p-8 bg-white/60 dark:bg-black/20 backdrop-blur"
                 >
                     <h2 className="text-3xl font-serif mb-5">Specifications</h2>
@@ -254,7 +254,7 @@ export default function WoodenFlooringPage() {
                     initial={{ opacity: 0, y: 22 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: false, amount: 0.25 }}
-                    transition={{ duration: 0.72, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+                    transition={{ duration: 0.6, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
                     className="rounded-[2rem] border border-accent/60 p-6 md:p-8 bg-white/60 dark:bg-black/20 backdrop-blur"
                 >
                     <h2 className="text-3xl font-serif mb-5">Installation & Local Fit</h2>
@@ -267,7 +267,7 @@ export default function WoodenFlooringPage() {
                 initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: false, amount: 0.22 }}
-                transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
+                transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                 className="relative z-10 mt-20"
             >
                 <h2 className="text-3xl md:text-4xl font-serif mb-8">Frequently Asked Questions</h2>
@@ -279,7 +279,7 @@ export default function WoodenFlooringPage() {
                             initial={{ opacity: 0, y: 14 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: false, amount: 0.35 }}
-                            transition={{ duration: 0.55, delay: index * 0.08, ease: [0.22, 1, 0.36, 1] }}
+                            transition={{ duration: 0.6, delay: Math.min(index * 0.08, 0.12), ease: [0.22, 1, 0.36, 1] }}
                             className="rounded-2xl border border-accent/60 bg-white/60 dark:bg-black/20 backdrop-blur overflow-hidden"
                         >
                             <button

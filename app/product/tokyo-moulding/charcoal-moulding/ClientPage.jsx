@@ -41,7 +41,7 @@ export default function CharcoalMouldingPage() {
                 <motion.div
                     initial={{ opacity: 0, x: -30 }}
                     animate={{ opacity: 1, x: 0 }}
-                    transition={{ duration: 1 }}
+                    transition={{ duration: 0.6 }}
                     className="flex flex-col justify-center pr-0 lg:pr-12 relative z-10"
                 >
                     <div className="flex items-center gap-4 mb-10 w-full">
@@ -69,7 +69,7 @@ export default function CharcoalMouldingPage() {
                 <motion.div
                     initial={{ opacity: 0, scale: 0.95 }}
                     animate={{ opacity: 1, scale: 1 }}
-                    transition={{ duration: 1, delay: 0.2 }}
+                    transition={{ duration: 0.6, delay: 0.12 }}
                     className="relative h-[65vh] w-full bg-[#111] overflow-hidden group shadow-2xl relative p-6"
                 >
                     {/* Linear Framing Aesthetics */}
@@ -111,7 +111,7 @@ export default function CharcoalMouldingPage() {
                                 initial={{ opacity: 0 }}
                                 whileInView={{ opacity: 1 }}
                                 viewport={{ once: true }}
-                                transition={{ delay: 0.1 * idx }}
+                                transition={{ delay: Math.min(0.1 * idx, 0.12)}}
                                 className="bg-[#0f0f0f] border-t-2 border-transparent hover:border-accent p-8 lg:p-12 transition-all group flex flex-col justify-between"
                             >
                                 <div className="text-neutral-600 group-hover:text-accent transition-colors duration-500 mb-12">
@@ -157,7 +157,7 @@ export default function CharcoalMouldingPage() {
                             initial={{ opacity: 0, scale: 0.95 }}
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
-                            transition={{ duration: 0.6, delay: (idx % 4) * 0.1 }}
+                            transition={{ duration: 0.6, delay: Math.min((idx % 4) * 0.1, 0.12)}}
                             className="relative aspect-square overflow-hidden shadow-md group border border-white/5"
                         >
                             <Image

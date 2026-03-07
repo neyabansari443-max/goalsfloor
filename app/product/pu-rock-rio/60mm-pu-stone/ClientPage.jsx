@@ -42,7 +42,7 @@ export default function SixtyMmPuStonePage() {
                 <motion.div
                     initial={{ opacity: 0, x: -30 }}
                     animate={{ opacity: 1, x: 0 }}
-                    transition={{ duration: 1 }}
+                    transition={{ duration: 0.6 }}
                     className="lg:col-span-5 flex flex-col justify-end pb-12"
                 >
                     <div className="w-16 h-2 bg-accent mb-12" />
@@ -66,7 +66,7 @@ export default function SixtyMmPuStonePage() {
                 <motion.div
                     initial={{ opacity: 0, scale: 0.95 }}
                     animate={{ opacity: 1, scale: 1 }}
-                    transition={{ duration: 1, delay: 0.2 }}
+                    transition={{ duration: 0.6, delay: 0.12 }}
                     className="lg:col-span-7 h-[60vh] lg:h-[85vh] relative rounded-none border-[12px] border-black shadow-[0_0_100px_rgba(0,0,0,0.8)] overflow-hidden"
                 >
                     <Image src={seriesData.images[0]} alt="60mm Monolith" fill className="object-cover" priority />
@@ -103,7 +103,7 @@ export default function SixtyMmPuStonePage() {
                                 initial={{ opacity: 0, y: 20 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
-                                transition={{ delay: 0.1 * idx }}
+                                transition={{ delay: Math.min(0.1 * idx, 0.12)}}
                                 className="bg-neutral-900 border border-white/5 p-10 flex flex-col justify-between h-[350px] group hover:border-accent/40 transition-colors"
                             >
                                 <div className="text-neutral-600 group-hover:text-accent transition-colors duration-500">
@@ -132,7 +132,7 @@ export default function SixtyMmPuStonePage() {
                             initial={{ opacity: 0, scale: 0.9 }}
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
-                            transition={{ duration: 0.5, delay: (idx % 4) * 0.1 }}
+                            transition={{ duration: 0.6, delay: Math.min((idx % 4) * 0.1, 0.12)}}
                             className="relative aspect-square rounded-none overflow-hidden shadow-md group border border-white/10"
                         >
                             <Image

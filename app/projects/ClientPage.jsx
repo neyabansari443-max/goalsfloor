@@ -26,7 +26,7 @@ export default function ProjectsPage() {
                     className="text-sm sm:text-lg md:text-xl text-foreground/60 max-w-xl md:max-w-2xl mx-auto font-light"
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.6, delay: 0.1 }}
+                    transition={{ duration: 0.6, delay: 0.12 }}
                 >
                     Real homes and spaces, elevated by Goals Floors. Explore our gallery of completed architectural installations.
                 </motion.p>

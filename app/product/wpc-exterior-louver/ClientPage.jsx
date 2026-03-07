@@ -76,7 +76,7 @@ export default function WPCExteriorLouverPage() {
                             initial={{ opacity: 0, y: 28, rotate: -2 }}
                             whileInView={{ opacity: 1, y: 0, rotate: -2 }}
                             viewport={{ once: false, amount: 0.3 }}
-                            transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+                            transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                             className="col-span-2 sm:col-span-1 relative rounded-[2rem] overflow-hidden border-2 border-accent/60 min-h-[250px] sm:min-h-[560px]"
                         >
                             <Image src={imageSet[0]} alt="WPC exterior louver facade design" fill className="object-cover" sizes="(max-width: 640px) 100vw, 35vw" priority />
@@ -87,7 +87,7 @@ export default function WPCExteriorLouverPage() {
                                 initial={{ opacity: 0, y: -24, rotate: 2 }}
                                 whileInView={{ opacity: 1, y: 0, rotate: 2 }}
                                 viewport={{ once: false, amount: 0.35 }}
-                                transition={{ duration: 0.76, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
+                                transition={{ duration: 0.6, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
                                 className="relative rounded-full overflow-hidden border-2 border-accent/60 min-h-[170px]"
                             >
                                 <Image src={imageSet[1]} alt="Exterior louver corner profile" fill className="object-cover" sizes="(max-width: 640px) 100vw, 30vw" />
@@ -97,7 +97,7 @@ export default function WPCExteriorLouverPage() {
                                 initial={{ opacity: 0, y: 24, rotate: -1 }}
                                 whileInView={{ opacity: 1, y: 0, rotate: -1 }}
                                 viewport={{ once: false, amount: 0.35 }}
-                                transition={{ duration: 0.76, delay: 0.16, ease: [0.22, 1, 0.36, 1] }}
+                                transition={{ duration: 0.6, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
                                 className="relative rounded-[2rem] overflow-hidden border-2 border-accent/60 min-h-[170px]"
                             >
                                 <Image src={imageSet[2]} alt="WPC louver premium exterior installation" fill className="object-cover" sizes="(max-width: 640px) 100vw, 30vw" />
@@ -110,7 +110,7 @@ export default function WPCExteriorLouverPage() {
                     initial={{ opacity: 0, y: 24 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: false, amount: 0.25 }}
-                    transition={{ duration: 0.78, ease: [0.22, 1, 0.36, 1] }}
+                    transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                     className="xl:col-span-5 rounded-[2.4rem] border border-accent/60 p-6 md:p-8 bg-white/60 dark:bg-black/20 backdrop-blur flex flex-col justify-between"
                 >
                     <div>
@@ -147,7 +147,7 @@ export default function WPCExteriorLouverPage() {
                     initial={{ opacity: 0, y: 22 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: false, amount: 0.25 }}
-                    transition={{ duration: 0.72, ease: [0.22, 1, 0.36, 1] }}
+                    transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                     className="lg:col-span-7 rounded-[2rem] border border-accent/60 p-6 md:p-8 bg-white/60 dark:bg-black/20 backdrop-blur"
                 >
                     <h2 className="text-3xl md:text-4xl font-serif mb-6">Why Choose This Louver Range</h2>
@@ -158,7 +158,7 @@ export default function WPCExteriorLouverPage() {
                                 initial={{ opacity: 0, y: 14 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: false, amount: 0.45 }}
-                                transition={{ duration: 0.5, delay: index * 0.08, ease: [0.22, 1, 0.36, 1] }}
+                                transition={{ duration: 0.6, delay: Math.min(index * 0.08, 0.12), ease: [0.22, 1, 0.36, 1] }}
                                 className="rounded-2xl border border-accent/60 p-4 bg-background/60 dark:bg-black/10"
                             >
                                 <div className="flex items-start gap-3">
@@ -179,7 +179,7 @@ export default function WPCExteriorLouverPage() {
                     initial={{ opacity: 0, y: 22 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: false, amount: 0.25 }}
-                    transition={{ duration: 0.72, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+                    transition={{ duration: 0.6, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
                     className="lg:col-span-5 rounded-[2rem] border border-accent/60 p-5 bg-white/60 dark:bg-black/20 backdrop-blur"
                 >
                     <div className="relative h-[260px] sm:h-[320px] rounded-[1.6rem] overflow-hidden border-2 border-accent/60">
@@ -201,7 +201,7 @@ export default function WPCExteriorLouverPage() {
                     initial={{ opacity: 0, y: 22 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: false, amount: 0.25 }}
-                    transition={{ duration: 0.72, ease: [0.22, 1, 0.36, 1] }}
+                    transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                     className="rounded-[2rem] border border-accent/60 p-6 md:p-8 bg-white/60 dark:bg-black/20 backdrop-blur"
                 >
                     <h2 className="text-3xl font-serif mb-5">Specifications</h2>
@@ -219,7 +219,7 @@ export default function WPCExteriorLouverPage() {
                     initial={{ opacity: 0, y: 22 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: false, amount: 0.25 }}
-                    transition={{ duration: 0.72, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+                    transition={{ duration: 0.6, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
                     className="rounded-[2rem] border border-accent/60 p-6 md:p-8 bg-white/60 dark:bg-black/20 backdrop-blur"
                 >
                     <h2 className="text-3xl font-serif mb-5">Installation & Local Fit</h2>
@@ -232,7 +232,7 @@ export default function WPCExteriorLouverPage() {
                 initial={{ opacity: 0, y: 22 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: false, amount: 0.25 }}
-                transition={{ duration: 0.72, ease: [0.22, 1, 0.36, 1] }}
+                transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                 className="relative z-10 mt-20"
             >
                 <h2 className="text-3xl md:text-4xl font-serif mb-8">Frequently Asked Questions</h2>
@@ -243,7 +243,7 @@ export default function WPCExteriorLouverPage() {
                             initial={{ opacity: 0, y: 14 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: false, amount: 0.35 }}
-                            transition={{ duration: 0.55, delay: index * 0.08, ease: [0.22, 1, 0.36, 1] }}
+                            transition={{ duration: 0.6, delay: Math.min(index * 0.08, 0.12), ease: [0.22, 1, 0.36, 1] }}
                             className="rounded-2xl border border-accent/60 bg-white/60 dark:bg-black/20 backdrop-blur overflow-hidden"
                         >
                             <button

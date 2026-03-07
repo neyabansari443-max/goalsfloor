@@ -285,8 +285,8 @@ export default function InspirationGallery() {
                             animate={{ opacity: 1, scale: 1 }}
                             exit={{ opacity: 0, scale: 1.01 }}
                             transition={{
-                                opacity: { duration: 0.45, ease: "easeInOut" },
-                                scale: { duration: 1.1, ease: [0.22, 1, 0.36, 1] },
+                                opacity: { duration: 0.6, ease: "easeInOut" },
+                                scale: { duration: 0.6, ease: [0.22, 1, 0.36, 1] },
                             }}
                             className="absolute inset-0"
                         >
@@ -324,7 +324,7 @@ export default function InspirationGallery() {
                                     initial={{ x: "-100%" }}
                                     animate={{ x: "100%" }}
                                     transition={{
-                                        duration: 1.6,
+                                        duration: 0.6,
                                         ease: "easeInOut",
                                         repeat: Infinity,
                                     }}

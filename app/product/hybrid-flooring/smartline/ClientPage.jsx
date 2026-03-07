@@ -53,7 +53,7 @@ export default function SmartlineSeriesPage() {
                 <motion.div
                     initial={{ opacity: 0, y: 30 }}
                     animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.8 }}
+                    transition={{ duration: 0.6 }}
                     className="text-center max-w-4xl mx-auto mb-12"
                 >
                     <div className="inline-block px-4 py-1.5 rounded-full border border-accent bg-accent/5 text-accent text-xs font-bold tracking-[0.2em] uppercase mb-4">
@@ -70,7 +70,7 @@ export default function SmartlineSeriesPage() {
                 <motion.div
                     initial={{ opacity: 0, scale: 0.95 }}
                     animate={{ opacity: 1, scale: 1 }}
-                    transition={{ duration: 1, delay: 0.2 }}
+                    transition={{ duration: 0.6, delay: 0.12 }}
                     className="relative w-full h-[40vh] md:h-[60vh] lg:h-[70vh] rounded-[2rem] overflow-hidden shadow-[0_20px_50px_-12px_rgba(0,0,0,0.3)] border border-accent/60"
                 >
                     <Image
@@ -98,7 +98,7 @@ export default function SmartlineSeriesPage() {
                             initial={{ opacity: 0, x: -30 }}
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: true, amount: 0.2 }}
-                            transition={{ duration: 0.8 }}
+                            transition={{ duration: 0.6 }}
                             className="relative h-[400px] sm:h-[500px] flex items-center justify-center p-4 md:p-8"
                         >
                             {/* Base Image */}
@@ -124,7 +124,7 @@ export default function SmartlineSeriesPage() {
                                 initial={{ opacity: 0, y: 20 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
-                                transition={{ delay: 0.1 }}
+                                transition={{ delay: 0.12 }}
                                 className="text-lg text-neutral-600 dark:text-neutral-400 leading-relaxed font-light mb-12"
                             >
                                 {seriesData.longDescription}
@@ -137,7 +137,7 @@ export default function SmartlineSeriesPage() {
                                         initial={{ opacity: 0, y: 20 }}
                                         whileInView={{ opacity: 1, y: 0 }}
                                         viewport={{ once: true, amount: 0.2 }}
-                                        transition={{ duration: 0.5, delay: idx * 0.1 }}
+                                        transition={{ duration: 0.6, delay: Math.min(idx * 0.1, 0.12)}}
                                         className="flex flex-col p-6 rounded-2xl bg-neutral-50 dark:bg-white/[0.02] border border-neutral-200 dark:border-white/10 hover:border-accent dark:hover:border-accent transition-colors"
                                     >
                                         <div className="text-accent mb-4">
@@ -181,7 +181,7 @@ export default function SmartlineSeriesPage() {
                             initial={{ opacity: 0, scale: 0.9 }}
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
-                            transition={{ duration: 0.5, delay: idx * 0.1 }}
+                            transition={{ duration: 0.6, delay: Math.min(idx * 0.1, 0.12)}}
                             className="bg-white dark:bg-[#121212] p-8 rounded-[2rem] border border-accent/20 shadow-sm flex flex-col items-center justify-center text-center hover:border-accent transition-colors h-40"
                         >
                             <span className="text-xs text-neutral-500 dark:text-neutral-400 uppercase tracking-widest font-bold mb-3 block">{spec.label}</span>
@@ -205,7 +205,7 @@ export default function SmartlineSeriesPage() {
                             initial={{ opacity: 0, scale: 0.9 }}
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
-                            transition={{ duration: 0.5, delay: (idx % 4) * 0.1 }}
+                            transition={{ duration: 0.6, delay: Math.min((idx % 4) * 0.1, 0.12)}}
                             className="relative aspect-square rounded-2xl md:rounded-3xl overflow-hidden shadow-md group border border-accent/20"
                         >
                             <Image

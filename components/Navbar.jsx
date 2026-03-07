@@ -38,7 +38,7 @@ export default function Navbar() {
         <motion.nav
             initial={{ y: -100 }}
             animate={{ y: 0 }}
-            transition={{ duration: 0.8, delay: 0.8, ease: [0.16, 1, 0.3, 1] }}
+            transition={{ duration: 0.6, delay: 0.12, ease: [0.16, 1, 0.3, 1] }}
             className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-md border-b border-black/15 dark:border-white/10"
         >
             <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
@@ -95,7 +95,7 @@ export default function Navbar() {
                         initial={{ opacity: 0, y: -10 }}
                         animate={{ opacity: 1, y: 0 }}
                         exit={{ opacity: 0, y: -10 }}
-                        transition={{ duration: 0.2 }}
+                        transition={{ duration: 0 }}
                         className="md:hidden border-t border-black/10 dark:border-white/10 bg-background/95 backdrop-blur-md"
                     >
                         <div className="px-6 py-4 flex flex-col gap-1">

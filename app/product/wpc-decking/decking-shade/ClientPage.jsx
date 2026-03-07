@@ -41,7 +41,7 @@ export default function DeckingShadePage() {
                 <motion.div
                     initial={{ opacity: 0, scale: 0.95 }}
                     animate={{ opacity: 1, scale: 1 }}
-                    transition={{ duration: 1 }}
+                    transition={{ duration: 0.6 }}
                     className="relative w-full h-[50vh] min-h-[400px] lg:h-[70vh] rounded-[2rem] overflow-hidden shadow-2xl order-2 lg:order-1 border-4 border-white dark:border-[#1a1a1a]"
                 >
                     <Image
@@ -65,7 +65,7 @@ export default function DeckingShadePage() {
                 <motion.div
                     initial={{ opacity: 0, x: 30 }}
                     animate={{ opacity: 1, x: 0 }}
-                    transition={{ duration: 0.8 }}
+                    transition={{ duration: 0.6 }}
                     className="flex flex-col justify-center order-1 lg:order-2 lg:pr-12"
                 >
                     <div className="inline-block px-4 py-1.5 rounded-full border border-accent bg-accent/5 text-accent text-xs font-bold tracking-[0.2em] uppercase mb-6 w-max shadow-sm">
@@ -98,7 +98,7 @@ export default function DeckingShadePage() {
                         initial={{ opacity: 0, y: 30 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        transition={{ duration: 0.8 }}
+                        transition={{ duration: 0.6 }}
                         className="xl:col-span-5"
                     >
                         <h2 className="text-4xl md:text-5xl font-serif text-neutral-900 dark:text-white mb-8">
@@ -116,7 +116,7 @@ export default function DeckingShadePage() {
                                 initial={{ opacity: 0, y: 20 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
-                                transition={{ duration: 0.6, delay: idx * 0.1 }}
+                                transition={{ duration: 0.6, delay: Math.min(idx * 0.1, 0.12)}}
                                 className="bg-stone-50 dark:bg-[#1a1a1a] p-8 md:p-10 rounded-3xl border border-black/5 dark:border-white/5 hover:border-accent/40 transition-colors group relative overflow-hidden shadow-sm hover:shadow-xl"
                             >
                                 <div className="w-14 h-14 rounded-2xl bg-white dark:bg-[#222] shadow-sm flex items-center justify-center text-accent mb-6 group-hover:scale-110 transition-transform">
@@ -147,7 +147,7 @@ export default function DeckingShadePage() {
                             initial={{ opacity: 0, scale: 0.95 }}
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
-                            transition={{ duration: 0.5, delay: (idx % 4) * 0.1 }}
+                            transition={{ duration: 0.6, delay: Math.min((idx % 4) * 0.1, 0.12)}}
                             className="relative aspect-[4/5] rounded-[2rem] overflow-hidden shadow-lg group border border-black/5 dark:border-white/5 bg-[#111]"
                         >
                             <Image

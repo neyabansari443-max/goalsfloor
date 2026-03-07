@@ -92,7 +92,7 @@ export default function MasonryGrid({ projects, activeCategory }) {
                             <motion.div
                                 initial={{ opacity: 0, y: 20 }}
                                 animate={{ opacity: 1, y: 0 }}
-                                transition={{ delay: 0.2, duration: 0.4 }}
+                                transition={{ delay: 0.12, duration: 0.6 }}
                                 className="mt-4 sm:mt-6 text-center px-2"
                             >
                                 <h2 className="text-white text-lg sm:text-2xl font-serif font-medium mb-2">{selectedImage.title}</h2>

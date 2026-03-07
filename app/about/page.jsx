@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, Clock3, Layers3, Truck, Users } from "lucide-react";
+import Reveal from "../../components/Reveal";
 
 const stats = [
     { label: "Years of Experience", value: "19+" },
@@ -49,7 +50,7 @@ export default function AboutPage() {
     return (
         <main className="min-h-screen bg-background text-foreground pt-24 sm:pt-28 md:pt-32 pb-14 sm:pb-20">
             <section className="max-w-7xl mx-auto px-4 sm:px-6">
-                <div className="relative overflow-hidden rounded-3xl border border-black/10 dark:border-white/10 bg-[linear-gradient(120deg,rgba(212,175,55,0.12),transparent_40%),linear-gradient(180deg,rgba(255,255,255,0.72),rgba(255,255,255,0.72))] dark:bg-[linear-gradient(120deg,rgba(212,175,55,0.14),transparent_45%),linear-gradient(180deg,rgba(18,18,18,0.85),rgba(18,18,18,0.85))] p-7 sm:p-10 md:p-14">
+                <Reveal className="relative overflow-hidden rounded-3xl border border-black/10 dark:border-white/10 bg-[linear-gradient(120deg,rgba(212,175,55,0.12),transparent_40%),linear-gradient(180deg,rgba(255,255,255,0.72),rgba(255,255,255,0.72))] dark:bg-[linear-gradient(120deg,rgba(212,175,55,0.14),transparent_45%),linear-gradient(180deg,rgba(18,18,18,0.85),rgba(18,18,18,0.85))] p-7 sm:p-10 md:p-14">
                     <p className="text-[#D4AF37] uppercase tracking-[0.24em] text-xs sm:text-sm mb-4">About Goals Floors</p>
                     <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl leading-tight max-w-4xl">
                         Trusted Surface Partner For Inspired Spaces Since 2005
@@ -73,25 +74,24 @@ export default function AboutPage() {
                             Start Your Project
                         </Link>
                     </div>
-                </div>
+                </Reveal>
             </section>
 
             <section className="max-w-7xl mx-auto px-4 sm:px-6 mt-8 sm:mt-10">
                 <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
-                    {stats.map((item) => (
-                        <article
-                            key={item.label}
-                            className="rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.03] p-5 sm:p-6"
-                        >
-                            <p className="font-serif text-3xl sm:text-4xl text-[#D4AF37] leading-none">{item.value}</p>
-                            <p className="mt-2 text-xs sm:text-sm uppercase tracking-[0.12em] text-foreground/65">{item.label}</p>
-                        </article>
+                    {stats.map((item, index) => (
+                        <Reveal key={item.label} delay={index * 0.04}>
+                            <article className="rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.03] p-5 sm:p-6">
+                                <p className="font-serif text-3xl sm:text-4xl text-[#D4AF37] leading-none">{item.value}</p>
+                                <p className="mt-2 text-xs sm:text-sm uppercase tracking-[0.12em] text-foreground/65">{item.label}</p>
+                            </article>
+                        </Reveal>
                     ))}
                 </div>
             </section>
 
             <section className="max-w-7xl mx-auto px-4 sm:px-6 mt-12 sm:mt-16 grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
-                <article className="rounded-3xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.03] p-6 sm:p-8 md:p-10">
+                <Reveal className="rounded-3xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.03] p-6 sm:p-8 md:p-10">
                     <p className="text-[#D4AF37] uppercase tracking-[0.2em] text-xs sm:text-sm mb-3">Our Story</p>
                     <h2 className="font-serif text-3xl sm:text-4xl leading-tight mb-4">Always Best, Never Less</h2>
                     <p className="text-foreground/75 text-sm sm:text-base leading-relaxed mb-4">
@@ -102,9 +102,9 @@ export default function AboutPage() {
                         From modern residences to large-format commercial environments, our team helps clients choose surfaces that look timeless, perform strongly,
                         and stay reliable over years of use.
                     </p>
-                </article>
+                </Reveal>
 
-                <article className="rounded-3xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.03] p-6 sm:p-8 md:p-10">
+                <Reveal delay={0.06} className="rounded-3xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.03] p-6 sm:p-8 md:p-10">
                     <p className="text-[#D4AF37] uppercase tracking-[0.2em] text-xs sm:text-sm mb-3">What We Offer</p>
                     <h2 className="font-serif text-3xl sm:text-4xl leading-tight mb-4">End-to-End Material Ecosystem</h2>
                     <ul className="space-y-2.5">
@@ -115,36 +115,35 @@ export default function AboutPage() {
                             </li>
                         ))}
                     </ul>
-                </article>
+                </Reveal>
             </section>
 
             <section className="max-w-7xl mx-auto px-4 sm:px-6 mt-12 sm:mt-16">
-                <div className="mb-6 sm:mb-8">
+                <Reveal className="mb-6 sm:mb-8">
                     <p className="text-[#D4AF37] uppercase tracking-[0.2em] text-xs sm:text-sm mb-3">Why Clients Choose Us</p>
                     <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl leading-tight">Built on Trust, Delivered with Precision</h2>
-                </div>
+                </Reveal>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
-                    {differentiators.map((item) => {
+                    {differentiators.map((item, index) => {
                         const Icon = item.icon;
                         return (
-                            <article
-                                key={item.title}
-                                className="rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.03] p-5 sm:p-6"
-                            >
-                                <div className="w-11 h-11 rounded-xl border border-black/10 dark:border-white/10 bg-black/[0.03] dark:bg-white/[0.04] flex items-center justify-center text-[#D4AF37]">
-                                    <Icon size={20} />
-                                </div>
-                                <h3 className="mt-4 text-xl font-medium">{item.title}</h3>
-                                <p className="mt-2 text-foreground/70 text-sm sm:text-base">{item.description}</p>
-                            </article>
+                            <Reveal key={item.title} delay={index * 0.04}>
+                                <article className="rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.03] p-5 sm:p-6">
+                                    <div className="w-11 h-11 rounded-xl border border-black/10 dark:border-white/10 bg-black/[0.03] dark:bg-white/[0.04] flex items-center justify-center text-[#D4AF37]">
+                                        <Icon size={20} />
+                                    </div>
+                                    <h3 className="mt-4 text-xl font-medium">{item.title}</h3>
+                                    <p className="mt-2 text-foreground/70 text-sm sm:text-base">{item.description}</p>
+                                </article>
+                            </Reveal>
                         );
                     })}
                 </div>
             </section>
 
             <section className="max-w-7xl mx-auto px-4 sm:px-6 mt-12 sm:mt-16">
-                <div className="rounded-3xl border border-black/10 dark:border-white/10 bg-[linear-gradient(120deg,rgba(212,175,55,0.11),transparent_45%),linear-gradient(180deg,rgba(255,255,255,0.82),rgba(255,255,255,0.82))] dark:bg-[linear-gradient(120deg,rgba(212,175,55,0.14),transparent_45%),linear-gradient(180deg,rgba(24,24,27,0.94),rgba(24,24,27,0.94))] text-foreground dark:text-white p-7 sm:p-10 md:p-14">
+                <Reveal className="rounded-3xl border border-black/10 dark:border-white/10 bg-[linear-gradient(120deg,rgba(212,175,55,0.11),transparent_45%),linear-gradient(180deg,rgba(255,255,255,0.82),rgba(255,255,255,0.82))] dark:bg-[linear-gradient(120deg,rgba(212,175,55,0.14),transparent_45%),linear-gradient(180deg,rgba(24,24,27,0.94),rgba(24,24,27,0.94))] text-foreground dark:text-white p-7 sm:p-10 md:p-14">
                     <p className="text-[#D4AF37] uppercase tracking-[0.2em] text-xs sm:text-sm mb-3">Our Commitment</p>
                     <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl leading-tight max-w-4xl">
                         Every Surface Should Add Lasting Value To Your Space
@@ -153,7 +152,7 @@ export default function AboutPage() {
                         We are committed to helping you create spaces that inspire, impress, and endure. From consultation to completion,
                         our focus stays on material quality, finish consistency, and project confidence.
                     </p>
-                </div>
+                </Reveal>
             </section>
         </main>
     );

@@ -51,9 +51,9 @@ export default function ArtificialGrassPage() {
             opacity: 1,
             y: 0,
             transition: {
-                duration: 0.7,
+                duration: 0.6,
                 ease: [0.22, 1, 0.36, 1],
-                staggerChildren: 0.08
+                staggerChildren: 0.1
             }
         }
     };
@@ -63,7 +63,7 @@ export default function ArtificialGrassPage() {
         visible: {
             opacity: 1,
             transition: {
-                staggerChildren: 0.12,
+                staggerChildren: 0.1,
                 delayChildren: 0.08
             }
         }
@@ -75,7 +75,7 @@ export default function ArtificialGrassPage() {
             opacity: 1,
             y: 0,
             transition: {
-                duration: 0.7,
+                duration: 0.6,
                 ease: [0.22, 1, 0.36, 1]
             }
         }
@@ -88,7 +88,7 @@ export default function ArtificialGrassPage() {
             y: 0,
             scale: 1,
             transition: {
-                duration: 0.55,
+                duration: 0.6,
                 ease: [0.22, 1, 0.36, 1]
             }
         }
@@ -173,7 +173,7 @@ export default function ArtificialGrassPage() {
                         initial={{ opacity: 0, scale: 0.9, x: 20 }}
                         whileInView={{ opacity: 1, scale: 1, x: 0 }}
                         viewport={{ once: true, amount: 0.3 }}
-                        transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
+                        transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                         className="absolute top-10 right-10 w-[300px] h-[300px] rounded-full overflow-hidden shadow-xl border-8 border-background z-20"
                     >
                         <Image src={img1} alt="Artificial grass balcony installation" fill className="object-cover" sizes="300px" />
@@ -184,7 +184,7 @@ export default function ArtificialGrassPage() {
                         initial={{ opacity: 0, scale: 0.9, x: -20 }}
                         whileInView={{ opacity: 1, scale: 1, x: 0 }}
                         viewport={{ once: true, amount: 0.3 }}
-                        transition={{ duration: 0.75, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+                        transition={{ duration: 0.6, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
                         className="absolute top-[260px] left-4 w-[250px] h-[340px] rounded-[3rem] overflow-hidden shadow-2xl z-30"
                     >
                         <Image src={img2} alt="Artificial turf texture" fill className="object-cover" sizes="250px" />
@@ -195,7 +195,7 @@ export default function ArtificialGrassPage() {
                         initial={{ opacity: 0, scale: 0.9, y: 18 }}
                         whileInView={{ opacity: 1, scale: 1, y: 0 }}
                         viewport={{ once: true, amount: 0.3 }}
-                        transition={{ duration: 0.75, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
+                        transition={{ duration: 0.6, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
                         className="absolute top-[520px] right-16 w-[180px] h-[180px] rounded-full overflow-hidden shadow-lg border-4 border-background z-10"
                     >
                         <Image src={img3} alt="Pet friendly artificial grass" fill className="object-cover" sizes="200px" />
@@ -206,7 +206,7 @@ export default function ArtificialGrassPage() {
                         initial={{ opacity: 0, scale: 0.9, y: 20 }}
                         whileInView={{ opacity: 1, scale: 1, y: 0 }}
                         viewport={{ once: true, amount: 0.3 }}
-                        transition={{ duration: 0.75, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
+                        transition={{ duration: 0.6, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
                         className="absolute top-[650px] left-6 w-[360px] h-[210px] rounded-[4rem] overflow-hidden shadow-xl z-40"
                     >
                         <Image src={img4} alt="Outdoor synthetic lawn" fill className="object-cover" sizes="280px" />
@@ -228,7 +228,7 @@ export default function ArtificialGrassPage() {
                             initial={{ opacity: 0, x: -20 }}
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: true }}
-                            transition={{ delay: 0.1 }}
+                            transition={{ delay: 0.12 }}
                             className="relative w-full aspect-[4/5] rounded-[2rem] overflow-hidden shadow-md"
                         >
                             <Image src={img2} alt="Artificial turf texture" fill className="object-cover" sizes="50vw" />
@@ -237,7 +237,7 @@ export default function ArtificialGrassPage() {
                             initial={{ opacity: 0, x: 20 }}
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: true }}
-                            transition={{ delay: 0.2 }}
+                            transition={{ delay: 0.12 }}
                             className="relative w-full aspect-[4/5] rounded-full overflow-hidden shadow-md border-[6px] border-background"
                         >
                             <Image src={img3} alt="Pet friendly artificial grass" fill className="object-cover" sizes="50vw" />
@@ -248,7 +248,7 @@ export default function ArtificialGrassPage() {
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        transition={{ delay: 0.3 }}
+                        transition={{ delay: 0.12 }}
                         className="relative w-full h-[180px] rounded-[2rem] overflow-hidden shadow-lg"
                     >
                         <Image src={img4} alt="Outdoor synthetic lawn" fill className="object-cover" sizes="100vw" />
@@ -282,7 +282,7 @@ export default function ArtificialGrassPage() {
                 initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
-                transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+                transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                 className="mt-20 lg:mt-28 grid grid-cols-1 xl:grid-cols-[1.05fr_0.95fr] gap-8 items-start"
             >
                 <div className="rounded-[2rem] overflow-hidden border border-black/10 dark:border-white/10 bg-white dark:bg-white/[0.04] relative">
@@ -299,7 +299,7 @@ export default function ArtificialGrassPage() {
                                         initial={{ opacity: 0, x: -16 }}
                                         whileInView={{ opacity: 1, x: 0 }}
                                         viewport={{ once: true, amount: 0.6 }}
-                                        transition={{ duration: 0.45, delay: index * 0.05 }}
+                                        transition={{ duration: 0.6, delay: Math.min(index * 0.05, 0.12)}}
                                         className={index % 2 === 0 ? "bg-black/[0.02] dark:bg-white/[0.02]" : ""}
                                     >
                                         <td className="px-6 py-4 text-foreground/60 border-b border-black/10 dark:border-white/10">{spec.label}</td>
@@ -327,7 +327,7 @@ export default function ArtificialGrassPage() {
                                 initial={{ opacity: 0, x: -16 }}
                                 whileInView={{ opacity: 1, x: 0 }}
                                 viewport={{ once: true, amount: 0.4 }}
-                                transition={{ duration: 0.45, delay: index * 0.06 }}
+                                transition={{ duration: 0.6, delay: Math.min(index * 0.06, 0.12)}}
                                 className="flex items-start gap-3 text-foreground/75 text-sm"
                             >
                                 <CheckCircle2 className="w-4 h-4 mt-0.5 text-green-600 dark:text-green-400" />
@@ -342,7 +342,7 @@ export default function ArtificialGrassPage() {
                 initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
-                transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+                transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                 className="mt-20 lg:mt-28 rounded-[2rem] border border-black/10 dark:border-white/10 bg-gradient-to-r from-green-100/60 to-emerald-100/40 dark:from-green-500/10 dark:to-emerald-500/10 p-7 md:p-10"
             >
                 <h2 className="text-3xl md:text-4xl font-serif mb-4">Why Delhi NCR Prefers Artificial Grass</h2>
@@ -371,7 +371,7 @@ export default function ArtificialGrassPage() {
                 initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
-                transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+                transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                 className="mt-20 lg:mt-28"
             >
                 <div className="mb-8 text-center">
@@ -386,7 +386,7 @@ export default function ArtificialGrassPage() {
                             initial={{ opacity: 0, y: 12 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true, amount: 0.25 }}
-                            transition={{ duration: 0.45, delay: index * 0.05 }}
+                            transition={{ duration: 0.6, delay: Math.min(index * 0.05, 0.12)}}
                             className="rounded-2xl border border-black/10 dark:border-white/10 bg-white dark:bg-white/[0.04] overflow-hidden relative group"
                         >
                             <div className="absolute top-0 right-0 w-24 h-24 bg-accent/20 rounded-full blur-[30px] pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300 -translate-y-1/2 translate-x-1/2" />

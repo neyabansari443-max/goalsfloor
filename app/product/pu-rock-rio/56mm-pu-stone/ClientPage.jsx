@@ -40,7 +40,7 @@ export default function FiftySixMmPuStonePage() {
                 <motion.div
                     initial={{ opacity: 0, y: 40 }}
                     animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 1 }}
+                    transition={{ duration: 0.6 }}
                     className="flex flex-col items-center text-center max-w-4xl mx-auto mb-16"
                 >
                     <div className="inline-block px-4 py-1.5 rounded-full border border-accent/40 bg-accent/5 text-accent text-xs font-bold tracking-[0.2em] uppercase mb-6">
@@ -59,7 +59,7 @@ export default function FiftySixMmPuStonePage() {
                     <motion.div
                         initial={{ opacity: 0, scale: 0.9, x: -50 }}
                         animate={{ opacity: 1, scale: 1, x: 0 }}
-                        transition={{ duration: 1, delay: 0.2 }}
+                        transition={{ duration: 0.6, delay: 0.12 }}
                         className="absolute left-0 md:left-10 w-[70%] md:w-[60%] h-[80%] rounded-[2rem] overflow-hidden shadow-2xl border border-accent/30 z-0"
                     >
                         <Image src={seriesData.images[0]} alt="56mm Base" fill className="object-cover" priority />
@@ -69,7 +69,7 @@ export default function FiftySixMmPuStonePage() {
                     <motion.div
                         initial={{ opacity: 0, scale: 0.9, x: 50, y: 30 }}
                         animate={{ opacity: 1, scale: 1, x: 0, y: 0 }}
-                        transition={{ duration: 1, delay: 0.4 }}
+                        transition={{ duration: 0.6, delay: 0.12 }}
                         className="absolute right-0 md:right-10 top-10 md:top-20 w-[55%] md:w-[45%] h-[75%] rounded-[2rem] overflow-hidden shadow-[0_30px_60px_-15px_rgba(0,0,0,0.5)] border-4 border-white dark:border-[#111111] z-10"
                     >
                         <Image src={seriesData.images[1] || seriesData.images[0]} alt="56mm Overlay" fill className="object-cover" priority />
@@ -94,7 +94,7 @@ export default function FiftySixMmPuStonePage() {
                                 initial={{ opacity: 0, y: 20 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
-                                transition={{ delay: 0.1 }}
+                                transition={{ delay: 0.12 }}
                                 className="text-lg text-neutral-600 dark:text-neutral-400 leading-relaxed font-light mb-12"
                             >
                                 {seriesData.longDescription}
@@ -107,7 +107,7 @@ export default function FiftySixMmPuStonePage() {
                                         initial={{ opacity: 0, y: 10 }}
                                         whileInView={{ opacity: 1, y: 0 }}
                                         viewport={{ once: true }}
-                                        transition={{ delay: 0.1 * idx }}
+                                        transition={{ delay: Math.min(0.1 * idx, 0.12)}}
                                         className="flex items-start gap-4"
                                     >
                                         <div className="flex-shrink-0 w-10 h-10 rounded-full bg-accent/10 border border-accent/20 flex items-center justify-center text-accent">
@@ -156,7 +156,7 @@ export default function FiftySixMmPuStonePage() {
                             initial={{ opacity: 0, scale: 0.9 }}
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
-                            transition={{ duration: 0.5, delay: (idx % 4) * 0.1 }}
+                            transition={{ duration: 0.6, delay: Math.min((idx % 4) * 0.1, 0.12)}}
                             className="relative aspect-square rounded-2xl overflow-hidden shadow-md group border border-accent/20"
                         >
                             <Image

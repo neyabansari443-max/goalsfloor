@@ -95,7 +95,7 @@ export default function TokyoMouldingPage() {
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: false, amount: 0.3 }}
-                        transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
+                        transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                     >
                         <span className="text-accent font-bold tracking-wider uppercase text-xs md:text-sm mb-4 block">
                             Premium Decorative Profile System
@@ -146,7 +146,7 @@ export default function TokyoMouldingPage() {
                         initial={{ opacity: 0, scale: 0.92, x: 20 }}
                         whileInView={{ opacity: 1, scale: 1, x: 0 }}
                         viewport={{ once: false, amount: 0.3 }}
-                        transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+                        transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                         className="absolute top-8 left-8 w-[44%] h-[42%] rounded-[3rem] overflow-hidden shadow-2xl border-4 border-accent/60 z-30"
                     >
                         <Image src={imageSet[0]} alt="Tokyo moulding main design" fill className="object-cover" sizes="(max-width: 1024px) 40vw, 360px" priority />
@@ -157,7 +157,7 @@ export default function TokyoMouldingPage() {
                         initial={{ opacity: 0, scale: 0.92, x: -20 }}
                         whileInView={{ opacity: 1, scale: 1, x: 0 }}
                         viewport={{ once: false, amount: 0.3 }}
-                        transition={{ duration: 0.8, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+                        transition={{ duration: 0.6, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
                         className="absolute top-20 right-10 w-[38%] h-[30%] rounded-full overflow-hidden shadow-xl border-4 border-accent/60 z-20"
                     >
                         <Image src={imageSet[1]} alt="Premium moulding charcoal finish" fill className="object-cover" sizes="(max-width: 1024px) 30vw, 300px" />
@@ -168,7 +168,7 @@ export default function TokyoMouldingPage() {
                         initial={{ opacity: 0, scale: 0.92, y: 20 }}
                         whileInView={{ opacity: 1, scale: 1, y: 0 }}
                         viewport={{ once: false, amount: 0.3 }}
-                        transition={{ duration: 0.8, delay: 0.18, ease: [0.22, 1, 0.36, 1] }}
+                        transition={{ duration: 0.6, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
                         className="absolute bottom-[220px] left-16 w-[34%] h-[34%] rounded-full overflow-hidden shadow-xl border-4 border-accent/60 z-10"
                     >
                         <Image src={imageSet[2]} alt="Modern wall frame profile view" fill className="object-cover" sizes="(max-width: 1024px) 28vw, 260px" />
@@ -179,7 +179,7 @@ export default function TokyoMouldingPage() {
                         initial={{ opacity: 0, scale: 0.92, y: 24 }}
                         whileInView={{ opacity: 1, scale: 1, y: 0 }}
                         viewport={{ once: false, amount: 0.3 }}
-                        transition={{ duration: 0.8, delay: 0.26, ease: [0.22, 1, 0.36, 1] }}
+                        transition={{ duration: 0.6, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
                         className="absolute bottom-8 right-8 w-[62%] h-[30%] rounded-[3.5rem] overflow-hidden shadow-2xl border-4 border-accent/60 z-40"
                     >
                         <Image src={imageSet[3]} alt="Tokyo moulding installed premium room" fill className="object-cover" sizes="(max-width: 1024px) 48vw, 460px" />
@@ -189,7 +189,7 @@ export default function TokyoMouldingPage() {
                         initial={{ opacity: 0, scale: 0.94 }}
                         whileInView={{ opacity: 1, scale: 1 }}
                         viewport={{ once: false, amount: 0.45 }}
-                        transition={{ duration: 0.75, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
+                        transition={{ duration: 0.6, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
                         className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 px-4 py-2 rounded-full bg-background/90 border border-accent/60 text-sm font-medium backdrop-blur z-50"
                     >
                         Signature Wall Detailing
@@ -203,7 +203,7 @@ export default function TokyoMouldingPage() {
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: false, amount: 0.45 }}
-                            transition={{ duration: 0.65, delay: index * 0.1, ease: [0.22, 1, 0.36, 1] }}
+                            transition={{ duration: 0.6, delay: Math.min(index * 0.1, 0.12), ease: [0.22, 1, 0.36, 1] }}
                             className={`relative w-full ${index === 2 ? "h-[210px] rounded-full" : "h-[230px] rounded-[2rem]"} overflow-hidden shadow-lg border-4 border-accent/60`}
                         >
                             <Image src={imageSet[index]} alt={`Tokyo moulding visual ${index + 1}`} fill className="object-cover" sizes="100vw" priority={index === 0} />
@@ -216,7 +216,7 @@ export default function TokyoMouldingPage() {
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: false, amount: 0.25 }}
-                transition={{ duration: 0.72, ease: [0.22, 1, 0.36, 1] }}
+                transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                 className="relative z-10 mt-20 grid grid-cols-1 lg:grid-cols-2 gap-6"
             >
                 <div className="rounded-[2rem] border border-accent/60 p-6 md:p-8 bg-white/60 dark:bg-black/20 backdrop-blur">
@@ -228,7 +228,7 @@ export default function TokyoMouldingPage() {
                                 initial={{ opacity: 0, x: 14 }}
                                 whileInView={{ opacity: 1, x: 0 }}
                                 viewport={{ once: false, amount: 0.45 }}
-                                transition={{ duration: 0.55, delay: index * 0.08, ease: [0.22, 1, 0.36, 1] }}
+                                transition={{ duration: 0.6, delay: Math.min(index * 0.08, 0.12), ease: [0.22, 1, 0.36, 1] }}
                                 className="rounded-2xl border border-accent/60 p-4 bg-background/60 dark:bg-black/10"
                             >
                                 <div className="flex items-start gap-3">
@@ -272,7 +272,7 @@ export default function TokyoMouldingPage() {
                                 initial={{ opacity: 0, x: -30 }}
                                 whileInView={{ opacity: 1, x: 0 }}
                                 viewport={{ once: true }}
-                                transition={{ duration: 0.8 }}
+                                transition={{ duration: 0.6 }}
                             >
                                 <span className="text-accent text-[10px] sm:text-xs font-bold tracking-[0.2em] uppercase mb-4 block">Dedicated Subcategories</span>
                                 <h2 className="text-4xl md:text-6xl font-serif text-neutral-900 dark:text-white tracking-tighter">
@@ -283,7 +283,7 @@ export default function TokyoMouldingPage() {
                                 initial={{ opacity: 0, x: 30 }}
                                 whileInView={{ opacity: 1, x: 0 }}
                                 viewport={{ once: true }}
-                                transition={{ duration: 0.8 }}
+                                transition={{ duration: 0.6 }}
                                 className="text-neutral-600 dark:text-neutral-400 font-light max-w-sm text-sm sm:text-base leading-relaxed"
                             >
                                 Refined geometries and elegant profiles designed to frame and structure your most ambitious interior spaces.
@@ -297,7 +297,7 @@ export default function TokyoMouldingPage() {
                                         initial={{ opacity: 0, y: 30 }}
                                         whileInView={{ opacity: 1, y: 0 }}
                                         viewport={{ once: true }}
-                                        transition={{ duration: 0.6, delay: idx * 0.1 }}
+                                        transition={{ duration: 0.6, delay: Math.min(idx * 0.1, 0.12)}}
                                         className="relative h-[400px] md:h-[500px] rounded-[2rem] overflow-hidden bg-[#111] border border-white/5"
                                     >
                                         <Image
@@ -331,7 +331,7 @@ export default function TokyoMouldingPage() {
                 initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: false, amount: 0.22 }}
-                transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
+                transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                 className="relative z-10 mt-20"
             >
                 <h2 className="text-3xl md:text-4xl font-serif mb-8">Frequently Asked Questions</h2>
@@ -343,7 +343,7 @@ export default function TokyoMouldingPage() {
                             initial={{ opacity: 0, y: 14 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: false, amount: 0.35 }}
-                            transition={{ duration: 0.55, delay: index * 0.08, ease: [0.22, 1, 0.36, 1] }}
+                            transition={{ duration: 0.6, delay: Math.min(index * 0.08, 0.12), ease: [0.22, 1, 0.36, 1] }}
                             className="rounded-2xl border border-accent/60 bg-white/60 dark:bg-black/20 backdrop-blur overflow-hidden"
                         >
                             <button
@@ -379,7 +379,7 @@ export default function TokyoMouldingPage() {
                 initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: false, amount: 0.25 }}
-                transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
+                transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                 className="relative z-10 mt-20"
             >
                 <div className="rounded-[2.2rem] border border-accent/60 p-4 sm:p-6 bg-white/60 dark:bg-black/20 backdrop-blur">
@@ -390,7 +390,7 @@ export default function TokyoMouldingPage() {
                                 initial={{ opacity: 0, y: 20 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: false, amount: 0.45 }}
-                                transition={{ duration: 0.55, delay: index * 0.08, ease: [0.22, 1, 0.36, 1] }}
+                                transition={{ duration: 0.6, delay: Math.min(index * 0.08, 0.12), ease: [0.22, 1, 0.36, 1] }}
                                 className={`relative overflow-hidden border-2 border-accent/60 ${index % 2 === 0 ? "rounded-[2rem] aspect-[4/5]" : "rounded-full aspect-square"}`}
                             >
                                 <Image src={src} alt={`Tokyo moulding gallery ${index + 1}`} fill className="object-cover" sizes="(max-width: 1024px) 50vw, 25vw" />

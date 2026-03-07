@@ -124,7 +124,7 @@ export default function ServicesPage() {
                         <motion.h1
                             initial={{ opacity: 0, y: 28 }}
                             animate={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.7, delay: 0.12 }}
+                            transition={{ duration: 0.6, delay: 0.12 }}
                             className="font-serif text-4xl sm:text-5xl md:text-7xl font-medium leading-[1.05] text-white"
                         >
                             Precision. Speed. Perfection.
@@ -132,7 +132,7 @@ export default function ServicesPage() {
                         <motion.p
                             initial={{ opacity: 0, y: 24 }}
                             animate={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.7, delay: 0.24 }}
+                            transition={{ duration: 0.6, delay: 0.12 }}
                             className="mt-5 sm:mt-7 text-white/80 text-base sm:text-lg md:text-xl max-w-2xl"
                         >
                             Transforming spaces with premium wall & floor solutions.
@@ -140,7 +140,7 @@ export default function ServicesPage() {
                         <motion.div
                             initial={{ opacity: 0, y: 24 }}
                             animate={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.7, delay: 0.36 }}
+                            transition={{ duration: 0.6, delay: 0.12 }}
                             className="mt-9 flex flex-wrap gap-3"
                         >
                             <a
@@ -178,7 +178,7 @@ export default function ServicesPage() {
                                 initial={{ opacity: 0, y: 24 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true, amount: 0.2 }}
-                                transition={{ duration: 0.45, delay: index * 0.06 }}
+                                transition={{ duration: 0.6, delay: Math.min(index * 0.06, 0.12)}}
                                 className="group rounded-2xl border border-black/10 dark:border-white/10 bg-white/60 dark:bg-white/[0.03] p-6 sm:p-7 hover:-translate-y-1 hover:border-accent/45 hover:shadow-[0_0_0_1px_rgba(212,175,55,0.3)] transition-all duration-300"
                             >
                                 <div className="w-12 h-12 rounded-xl bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 flex items-center justify-center text-accent mb-5">
@@ -253,7 +253,7 @@ export default function ServicesPage() {
                                             initial={{ opacity: 0, y: 28 }}
                                             whileInView={{ opacity: 1, y: 0 }}
                                             viewport={{ once: true, amount: 0.25 }}
-                                            transition={{ duration: 0.45 }}
+                                            transition={{ duration: 0.6 }}
                                             className="rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.03] px-5 py-5 sm:px-6 sm:py-6"
                                         >
                                             <p className="text-accent text-xs tracking-[0.2em] mb-2">STEP {item.step}</p>

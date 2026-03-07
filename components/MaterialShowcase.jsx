@@ -33,7 +33,7 @@ export default function MaterialShowcase() {
                         initial={{ opacity: 0, x: -30 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true, margin: "-100px" }}
-                        transition={{ duration: 0.8 }}
+                        transition={{ duration: 0.6 }}
                     >
                         <span className="block text-accent text-sm font-medium tracking-widest uppercase mb-4">
                             Engineering Excellence
@@ -55,7 +55,7 @@ export default function MaterialShowcase() {
                                         initial={{ opacity: 0, y: 20 }}
                                         whileInView={{ opacity: 1, y: 0 }}
                                         viewport={{ once: true }}
-                                        transition={{ duration: 0.5, delay: 0.2 + (index * 0.1) }}
+                                        transition={{ duration: 0.6, delay: Math.min(0.1 + (index * 0.1), 0.12)}}
                                         className="flex items-start gap-6 group"
                                     >
                                         <div className="flex-shrink-0 w-12 h-12 rounded-full border border-black/10 dark:border-white/10 bg-black/[0.03] dark:bg-white/5 flex items-center justify-center text-accent group-hover:scale-110 group-hover:bg-accent/10 transition-all duration-300">
@@ -82,7 +82,7 @@ export default function MaterialShowcase() {
                         initial={{ opacity: 0, scale: 1.05 }}
                         whileInView={{ opacity: 1, scale: 1 }}
                         viewport={{ once: true }}
-                        transition={{ duration: 1, ease: "easeOut" }}
+                        transition={{ duration: 0.6, ease: "easeOut" }}
                         className="absolute inset-0 w-full h-full"
                     >
                         <Image

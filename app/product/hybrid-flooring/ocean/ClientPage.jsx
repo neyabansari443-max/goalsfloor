@@ -50,7 +50,7 @@ export default function OceanSeriesPage() {
                     <motion.div
                         initial={{ opacity: 0, x: -30 }}
                         animate={{ opacity: 1, x: 0 }}
-                        transition={{ duration: 0.8 }}
+                        transition={{ duration: 0.6 }}
                         className="lg:col-span-5 flex flex-col justify-center"
                     >
                         <div className="inline-block px-4 py-1.5 rounded-full border border-accent bg-accent/5 text-accent text-xs font-bold tracking-[0.2em] uppercase mb-6 w-max">
@@ -67,7 +67,7 @@ export default function OceanSeriesPage() {
                     <motion.div
                         initial={{ opacity: 0, scale: 0.95 }}
                         animate={{ opacity: 1, scale: 1 }}
-                        transition={{ duration: 1, delay: 0.2 }}
+                        transition={{ duration: 0.6, delay: 0.12 }}
                         className="lg:col-span-7 h-[50vh] min-h-[400px] lg:h-[70vh] rounded-[2rem] overflow-hidden relative shadow-2xl border border-accent/60"
                     >
                         <Image
@@ -91,7 +91,7 @@ export default function OceanSeriesPage() {
                         initial={{ opacity: 0, y: 30 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true, amount: 0.2 }}
-                        transition={{ duration: 0.8 }}
+                        transition={{ duration: 0.6 }}
                     >
                         <h2 className="text-3xl md:text-5xl font-serif text-neutral-900 dark:text-white mb-8">
                             Unparalleled Realism.<br />
@@ -109,7 +109,7 @@ export default function OceanSeriesPage() {
                                 initial={{ opacity: 0, y: 20 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true, amount: 0.2 }}
-                                transition={{ duration: 0.6, delay: idx * 0.1 }}
+                                transition={{ duration: 0.6, delay: Math.min(idx * 0.1, 0.12)}}
                                 className="bg-stone-50 dark:bg-[#1a1a1a] p-8 rounded-2xl border border-accent/30 hover:border-accent transition-colors group"
                             >
                                 <div className="text-accent mb-6 group-hover:scale-110 transition-transform origin-left">
@@ -147,7 +147,7 @@ export default function OceanSeriesPage() {
                                     initial={{ opacity: 0, y: 10 }}
                                     whileInView={{ opacity: 1, y: 0 }}
                                     viewport={{ once: true }}
-                                    transition={{ delay: idx * 0.1 }}
+                                    transition={{ delay: Math.min(idx * 0.1, 0.12)}}
                                     className="flex flex-col"
                                 >
                                     <span className="text-xs text-accent uppercase tracking-wider font-bold mb-1">{spec.label}</span>
@@ -163,7 +163,7 @@ export default function OceanSeriesPage() {
                             initial={{ opacity: 0, scale: 0.95 }}
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
-                            transition={{ duration: 0.8 }}
+                            transition={{ duration: 0.6 }}
                             className="col-span-2 row-span-2 md:col-span-1 md:row-span-2 relative flex items-center justify-center p-4 lg:p-8"
                         >
                             {/* Base Image */}
@@ -179,7 +179,7 @@ export default function OceanSeriesPage() {
                             initial={{ opacity: 0, scale: 0.95 }}
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
-                            transition={{ duration: 0.8, delay: 0.2 }}
+                            transition={{ duration: 0.6, delay: 0.12 }}
                             className="col-span-1 row-span-1 relative rounded-2xl overflow-hidden hidden md:block border border-accent/50"
                         >
                             <Image src={showcaseTileImage} alt="Showcase 2" fill className="object-cover hover:scale-105 transition-transform duration-700" />
@@ -188,7 +188,7 @@ export default function OceanSeriesPage() {
                             initial={{ opacity: 0, scale: 0.95 }}
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
-                            transition={{ duration: 0.8, delay: 0.4 }}
+                            transition={{ duration: 0.6, delay: 0.12 }}
                             className="col-span-1 row-span-1 relative rounded-2xl overflow-hidden hidden md:block bg-neutral-900 border border-accent/50 p-6 flex flex-col justify-end"
                         >
                             <Image src={showcaseFeatureImage} alt="Showcase Feature" fill className="object-cover" />

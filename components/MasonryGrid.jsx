@@ -21,7 +21,7 @@ const masonryItems = [
     {
         id: 3,
         type: "Wide",
-        classes: "col-span-2 row-span-1 md:col-span-2 md:row-span-1",
+        classes: "col-span-1 row-span-1 sm:col-span-2 sm:row-span-1 lg:col-span-2 lg:row-span-1",
         image: "https://res.cloudinary.com/dcezlxt8r/image/upload/v1772478704/wpc_Exterior_Louvers_2.png",
     },
     {
@@ -45,7 +45,7 @@ const masonryItems = [
     {
         id: 7,
         type: "Wide",
-        classes: "col-span-2 row-span-1",
+        classes: "col-span-1 row-span-1 sm:col-span-2 sm:row-span-1 lg:col-span-2 lg:row-span-1",
         image: "https://res.cloudinary.com/dcezlxt8r/image/upload/v1772476418/premium_Artificial_grass_installed_photo.jpg",
     },
     {
@@ -63,7 +63,7 @@ const masonryItems = [
     {
         id: 10,
         type: "CTA",
-        classes: "col-span-2 row-span-1",
+        classes: "col-span-2 row-span-1 lg:col-span-2 lg:row-span-1",
     },
 ];
 
@@ -72,8 +72,8 @@ const containerVariants = {
     visible: {
         opacity: 1,
         transition: {
-            staggerChildren: 0.15,
-            delayChildren: 0.2, // Slight delay before grid starts appearing
+            staggerChildren: 0.1,
+            delayChildren: 0.12, // Slight delay before grid starts appearing
         },
     },
 };
@@ -244,7 +244,7 @@ export default function MasonryGrid() {
                 initial="hidden"
                 whileInView="visible"
                 viewport={{ once: true, margin: "-100px" }} // Trigger animation slightly before scrolling into full view
-                className="grid grid-cols-2 lg:grid-cols-4 auto-rows-[200px] gap-4"
+                className="grid grid-cols-2 lg:grid-cols-4 grid-flow-dense auto-rows-[200px] gap-4"
                 onMouseEnter={(event) => {
                     if (!isDesktop) return;
                     setCursor({ x: event.clientX, y: event.clientY });
@@ -278,15 +278,15 @@ export default function MasonryGrid() {
             `}
                     >
                         {item.type === "CTA" ? (
-                            <div className="absolute inset-0 bg-gradient-to-br from-zinc-900 via-zinc-900 to-black text-white p-6 md:p-8 flex items-center justify-between gap-4">
-                                <div>
-                                    <p className="text-accent uppercase tracking-[0.18em] text-xs mb-2">Need Expert Help?</p>
-                                    <h3 className="font-serif text-2xl md:text-3xl leading-tight">Book A Service Visit</h3>
-                                    <p className="text-white/70 text-sm mt-2">Schedule your flooring and panel consultation in Gurugram, Delhi NCR.</p>
+                            <div className="absolute inset-0 bg-gradient-to-br from-zinc-900 via-zinc-900 to-black text-white p-4 sm:p-6 md:p-8 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 sm:gap-4">
+                                <div className="min-w-0 pr-1 sm:pr-2">
+                                    <p className="text-accent uppercase font-semibold tracking-[0.12em] text-[11px] sm:text-xs leading-none mb-2">Need Expert Help?</p>
+                                    <h3 className="font-serif text-xl sm:text-2xl md:text-3xl leading-[1.08] text-balance">Book A Service Visit</h3>
+                                    <p className="text-white/70 text-xs sm:text-sm mt-2 max-w-[26ch] line-clamp-2 sm:line-clamp-none">Schedule your flooring and panel consultation in Gurugram, Delhi NCR.</p>
                                 </div>
                                 <Link
                                     href="/contact"
-                                    className="shrink-0 inline-flex items-center justify-center rounded-full bg-accent text-black font-semibold px-5 py-2.5 hover:brightness-110 transition"
+                                    className="shrink-0 inline-flex items-center justify-center whitespace-nowrap rounded-full bg-accent text-black font-semibold text-sm sm:text-base px-4 sm:px-5 py-2 sm:py-2.5 hover:brightness-110 transition"
                                 >
                                     Book Service
                                 </Link>

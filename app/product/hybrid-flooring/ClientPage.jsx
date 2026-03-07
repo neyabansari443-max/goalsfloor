@@ -42,14 +42,14 @@ export default function HybridFlooringPage() {
                     initial={{ opacity: 0, x: -40 }}
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: false, amount: 0.2 }}
-                    transition={{ duration: 0.8, ease: "easeOut" }}
+                    transition={{ duration: 0.6, ease: "easeOut" }}
                     className="xl:col-span-5 flex flex-col justify-center h-full pt-8"
                 >
                     <motion.span
                         initial={{ opacity: 0, y: 10 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: false }}
-                        transition={{ delay: 0.1, duration: 0.6 }}
+                        transition={{ delay: 0.12, duration: 0.6 }}
                         className="text-accent font-bold tracking-widest uppercase text-sm mb-4"
                     >
                         Waterproof Excellence
@@ -58,7 +58,7 @@ export default function HybridFlooringPage() {
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: false }}
-                        transition={{ delay: 0.2, duration: 0.8 }}
+                        transition={{ delay: 0.12, duration: 0.6 }}
                         className="text-4xl sm:text-5xl lg:text-7xl font-serif font-medium text-neutral-900 dark:text-white mb-6 leading-tight"
                     >
                         {data.name}
@@ -67,7 +67,7 @@ export default function HybridFlooringPage() {
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: false }}
-                        transition={{ delay: 0.3, duration: 0.8 }}
+                        transition={{ delay: 0.12, duration: 0.6 }}
                         className="text-lg text-neutral-600 dark:text-neutral-400 mb-10 leading-relaxed font-light"
                     >
                         {data.longDescription}
@@ -80,7 +80,7 @@ export default function HybridFlooringPage() {
                                 initial={{ opacity: 0, scale: 0.9, y: 20 }}
                                 whileInView={{ opacity: 1, scale: 1, y: 0 }}
                                 viewport={{ once: false, margin: "-50px" }}
-                                transition={{ delay: 0.2 + (i * 0.1), duration: 0.6 }}
+                                transition={{ delay: Math.min(0.1 + (i * 0.1), 0.12), duration: 0.6 }}
                                 className="bg-white dark:bg-white/[0.04] p-6 rounded-2xl shadow-sm border border-neutral-100 dark:border-white/10 hover:shadow-md hover:-translate-y-1 transition-all"
                             >
                                 <div className="text-accent mb-4">
@@ -99,7 +99,7 @@ export default function HybridFlooringPage() {
                         initial={{ opacity: 0, scale: 0.9, y: 30 }}
                         whileInView={{ opacity: 1, scale: 1, y: 0 }}
                         viewport={{ once: false, amount: 0.1 }}
-                        transition={{ duration: 0.9, ease: "easeOut" }}
+                        transition={{ duration: 0.6, ease: "easeOut" }}
                         className="col-span-2 row-span-1 rounded-[2.5rem] overflow-hidden relative shadow-lg group border border-transparent dark:border-white/10"
                     >
                         <Image src={mainImage} alt={data.name} fill className="object-cover transition-transform duration-700 group-hover:scale-105" priority />
@@ -110,7 +110,7 @@ export default function HybridFlooringPage() {
                         initial={{ opacity: 0, scale: 0.9, x: -30 }}
                         whileInView={{ opacity: 1, scale: 1, x: 0 }}
                         viewport={{ once: false, amount: 0.1 }}
-                        transition={{ duration: 0.9, delay: 0.1, ease: "easeOut" }}
+                        transition={{ duration: 0.6, delay: 0.12, ease: "easeOut" }}
                         className="col-span-1 row-span-1 border border-neutral-200 dark:border-white/10 rounded-[2.5rem] overflow-hidden relative shadow-md group"
                     >
                         <Image src={subImage1} alt="Hybrid Detail 1" fill className="object-cover transition-transform duration-700 group-hover:scale-110" />
@@ -120,7 +120,7 @@ export default function HybridFlooringPage() {
                         initial={{ opacity: 0, scale: 0.9, x: 30 }}
                         whileInView={{ opacity: 1, scale: 1, x: 0 }}
                         viewport={{ once: false, amount: 0.1 }}
-                        transition={{ duration: 0.9, delay: 0.2, ease: "easeOut" }}
+                        transition={{ duration: 0.6, delay: 0.12, ease: "easeOut" }}
                         className="col-span-1 row-span-1 bg-neutral-900 rounded-[2.5rem] overflow-hidden relative shadow-md p-8 flex flex-col justify-end group border border-transparent dark:border-white/10"
                     >
                         <div className="absolute top-0 left-0 w-48 h-48 bg-accent/20 rounded-full blur-[60px] -translate-y-1/2 -translate-x-1/2 pointer-events-none z-10" />
@@ -135,7 +135,7 @@ export default function HybridFlooringPage() {
                         initial={{ opacity: 0, scale: 0.9, y: 40 }}
                         whileInView={{ opacity: 1, scale: 1, y: 0 }}
                         viewport={{ once: false, amount: 0.1 }}
-                        transition={{ duration: 0.9, delay: 0.3, ease: "easeOut" }}
+                        transition={{ duration: 0.6, delay: 0.12, ease: "easeOut" }}
                         className="col-span-2 row-span-1 rounded-[2.5rem] overflow-hidden relative shadow-lg group border border-transparent dark:border-white/10"
                     >
                         <Image src={subImage3} alt="Hybrid Detail 3" fill className="object-cover transition-transform duration-700 group-hover:scale-105" />
@@ -160,7 +160,7 @@ export default function HybridFlooringPage() {
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        transition={{ delay: 0.1 }}
+                        transition={{ delay: 0.12 }}
                         className="text-neutral-500 dark:text-neutral-400 mt-4 relative z-10"
                     >
                         Discover our premium ranges engineered for specific lifestyles.
@@ -174,7 +174,7 @@ export default function HybridFlooringPage() {
                             initial={{ opacity: 0, y: 40 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true, amount: 0.2 }}
-                            transition={{ duration: 0.7, delay: idx * 0.2 }}
+                            transition={{ duration: 0.6, delay: Math.min(idx * 0.2, 0.12)}}
                         >
                             <Link href={`/product/hybrid-flooring/${sub.id}`} className="group block relative overflow-hidden rounded-[2.5rem] bg-white dark:bg-[#121212] border border-accent/20 hover:border-accent shadow-xl transition-all h-[280px] sm:h-[400px] lg:h-[500px]">
                                 <div className="absolute inset-0 z-0">
@@ -202,7 +202,7 @@ export default function HybridFlooringPage() {
                 initial={{ opacity: 0, y: 50, scale: 0.95 }}
                 whileInView={{ opacity: 1, y: 0, scale: 1 }}
                 viewport={{ once: false, amount: 0.2 }}
-                transition={{ duration: 0.8, ease: "easeOut" }}
+                transition={{ duration: 0.6, ease: "easeOut" }}
                 className="mt-24 lg:mt-32 bg-white dark:bg-white/[0.03] rounded-[3rem] p-8 md:p-16 shadow-xl border border-neutral-100 dark:border-white/10 relative overflow-hidden"
             >
                 <div className="absolute bottom-0 right-0 w-96 h-96 bg-accent/15 rounded-full blur-[100px] translate-y-1/3 translate-x-1/3 pointer-events-none" />
@@ -217,7 +217,7 @@ export default function HybridFlooringPage() {
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: false }}
-                            transition={{ delay: 0.2 + (index * 0.1) }}
+                            transition={{ delay: Math.min(0.1 + (index * 0.1), 0.12)}}
                             className="pt-4 md:pt-0 text-center px-4"
                         >
                             <span className="block text-sm text-neutral-500 dark:text-neutral-400 uppercase tracking-wider mb-2">{spec.label}</span>
@@ -235,12 +235,12 @@ export default function HybridFlooringPage() {
                     initial={{ opacity: 0, x: -50, rotate: -2 }}
                     whileInView={{ opacity: 1, x: 0, rotate: 0 }}
                     viewport={{ once: false, amount: 0.2 }}
-                    transition={{ duration: 0.8 }}
+                    transition={{ duration: 0.6 }}
                     className="bg-neutral-900 dark:bg-white/[0.03] border border-transparent dark:border-white/10 text-white p-8 md:p-12 rounded-[3rem] shadow-2xl relative overflow-hidden"
                 >
                     <div className="absolute top-0 right-0 w-64 h-64 bg-accent/20 rounded-full blur-[80px] -translate-y-1/2 translate-x-1/2" />
                     <h2 className="text-3xl font-serif mb-6 relative z-10 flex items-center gap-4 text-white">
-                        <motion.div whileHover={{ rotate: 180 }} transition={{ duration: 0.5 }}>
+                        <motion.div whileHover={{ rotate: 180 }} transition={{ duration: 0.6 }}>
                             <Wrench className="w-8 h-8 text-accent" />
                         </motion.div>
                         Installation Protocol
@@ -255,7 +255,7 @@ export default function HybridFlooringPage() {
                     initial={{ opacity: 0, x: 50 }}
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: false, amount: 0.2 }}
-                    transition={{ duration: 0.8, delay: 0.2 }}
+                    transition={{ duration: 0.6, delay: 0.12 }}
                     className="flex flex-col justify-center h-full sm:pr-8"
                 >
                     <span className="text-accent font-bold tracking-widest uppercase text-xs mb-4">Regional Suitability</span>

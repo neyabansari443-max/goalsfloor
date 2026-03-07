@@ -35,7 +35,7 @@ export default function Hero() {
             opacity: 1,
             transition: {
                 staggerChildren: 0.1,
-                delayChildren: 0.2,
+                delayChildren: 0.12,
             },
         },
     };
@@ -45,7 +45,7 @@ export default function Hero() {
         visible: {
             opacity: 1,
             y: 0,
-            transition: { duration: 0.8, ease: [0.16, 1, 0.3, 1] },
+            transition: { duration: 0.6, ease: [0.16, 1, 0.3, 1] },
         },
     };
 
@@ -82,7 +82,7 @@ export default function Hero() {
                 <motion.p
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 1, delay: 1.2, ease: "easeOut" }}
+                    transition={{ duration: 0.6, delay: 0.12, ease: "easeOut" }}
                     className="mt-8 text-lg md:text-xl text-foreground/80 max-w-2xl mx-auto font-light tracking-wide"
                 >
                     Discover curated collections of premium tiles that transform your vision into an extraordinary reality.
@@ -91,7 +91,7 @@ export default function Hero() {
                 <motion.div
                     initial={{ opacity: 0, scale: 0.9 }}
                     animate={{ opacity: 1, scale: 1 }}
-                    transition={{ duration: 0.8, delay: 1.5 }}
+                    transition={{ duration: 0.6, delay: 0.12 }}
                     className="mt-12 flex items-center justify-center gap-6"
                 >
                     <Link

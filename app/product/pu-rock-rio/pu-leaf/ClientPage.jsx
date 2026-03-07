@@ -44,13 +44,13 @@ export default function PuLeafPage() {
                     <motion.div
                         initial={{ opacity: 0, x: -30 }}
                         animate={{ opacity: 1, x: 0 }}
-                        transition={{ duration: 1 }}
+                        transition={{ duration: 0.6 }}
                         className="flex flex-col justify-center relative z-10"
                     >
                         <motion.div
                             initial={{ scale: 0 }}
                             animate={{ scale: 1 }}
-                            transition={{ duration: 0.5, delay: 0.2 }}
+                            transition={{ duration: 0.6, delay: 0.12 }}
                             className="w-12 h-12 rounded-full border border-accent/30 flex items-center justify-center mb-8 bg-accent/5"
                         >
                             <Sparkles className="w-5 h-5 text-accent" />
@@ -77,7 +77,7 @@ export default function PuLeafPage() {
                     <motion.div
                         initial={{ opacity: 0, scale: 0.95, y: 30 }}
                         animate={{ opacity: 1, scale: 1, y: 0 }}
-                        transition={{ duration: 1, delay: 0.2 }}
+                        transition={{ duration: 0.6, delay: 0.12 }}
                         className="relative h-[60vh] lg:h-[80vh] w-full rounded-t-full rounded-b-[3rem] overflow-hidden border border-accent/20 shadow-2xl"
                     >
                         <Image src={seriesData.images[0]} alt="PU Leaf Fluidity" fill className="object-cover" priority />
@@ -112,7 +112,7 @@ export default function PuLeafPage() {
                                 initial={{ opacity: 0, y: 20 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
-                                transition={{ delay: 0.1 * idx }}
+                                transition={{ delay: Math.min(0.1 * idx, 0.12)}}
                                 className="bg-white dark:bg-[#1a1a1a] rounded-[2.5rem] p-8 md:p-10 border border-neutral-100 dark:border-white/5 hover:border-accent/40 hover:-translate-y-2 transition-all duration-500 shadow-sm hover:shadow-xl group"
                             >
                                 <div className="w-12 h-12 rounded-full bg-neutral-100 dark:bg-[#222] flex items-center justify-center text-accent mb-8 group-hover:scale-110 transition-transform">
@@ -139,7 +139,7 @@ export default function PuLeafPage() {
                             initial={{ opacity: 0, scale: 0.9 }}
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
-                            transition={{ duration: 0.5, delay: (idx % 4) * 0.1 }}
+                            transition={{ duration: 0.6, delay: Math.min((idx % 4) * 0.1, 0.12)}}
                             className="relative aspect-square rounded-[3rem] overflow-hidden shadow-md group border border-neutral-100 dark:border-white/5"
                         >
                             <Image

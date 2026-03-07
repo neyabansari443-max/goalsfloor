@@ -42,7 +42,7 @@ export default function ThirtyMmPuStonePage() {
                     <motion.div
                         initial={{ opacity: 0, scale: 0.95 }}
                         animate={{ opacity: 1, scale: 1 }}
-                        transition={{ duration: 1, delay: 0.2 }}
+                        transition={{ duration: 0.6, delay: 0.12 }}
                         className="relative w-full h-[50vh] min-h-[400px] lg:h-[70vh] rounded-[2rem] overflow-hidden border border-accent/60 shadow-2xl order-2 lg:order-1"
                     >
                         <Image
@@ -66,7 +66,7 @@ export default function ThirtyMmPuStonePage() {
                     <motion.div
                         initial={{ opacity: 0, x: 30 }}
                         animate={{ opacity: 1, x: 0 }}
-                        transition={{ duration: 0.8 }}
+                        transition={{ duration: 0.6 }}
                         className="flex flex-col justify-center order-1 lg:order-2 lg:pl-8"
                     >
                         <div className="inline-block px-4 py-1.5 rounded-full border border-accent bg-accent/5 text-accent text-xs font-bold tracking-[0.2em] uppercase mb-6 w-max">
@@ -100,7 +100,7 @@ export default function ThirtyMmPuStonePage() {
                         initial={{ opacity: 0, y: 30 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true, amount: 0.2 }}
-                        transition={{ duration: 0.8 }}
+                        transition={{ duration: 0.6 }}
                         className="xl:col-span-5"
                     >
                         <h2 className="text-3xl md:text-5xl font-serif text-neutral-900 dark:text-white mb-8">
@@ -119,7 +119,7 @@ export default function ThirtyMmPuStonePage() {
                                 initial={{ opacity: 0, y: 20 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true, amount: 0.2 }}
-                                transition={{ duration: 0.6, delay: idx * 0.1 }}
+                                transition={{ duration: 0.6, delay: Math.min(idx * 0.1, 0.12)}}
                                 className="bg-neutral-50 dark:bg-[#1a1a1a] p-8 rounded-2xl border border-accent/20 hover:border-accent transition-colors group relative overflow-hidden"
                             >
                                 <div className="absolute -right-4 -top-4 opacity-5 pointer-events-none group-hover:scale-150 transition-transform duration-700">
@@ -164,7 +164,7 @@ export default function ThirtyMmPuStonePage() {
                                     initial={{ opacity: 0, y: 10 }}
                                     whileInView={{ opacity: 1, y: 0 }}
                                     viewport={{ once: true }}
-                                    transition={{ delay: idx * 0.1 }}
+                                    transition={{ delay: Math.min(idx * 0.1, 0.12)}}
                                     className="flex flex-col relative"
                                 >
                                     <span className="absolute -left-4 top-1 w-1.5 h-1.5 rounded-full bg-accent" />
@@ -191,7 +191,7 @@ export default function ThirtyMmPuStonePage() {
                             initial={{ opacity: 0, scale: 0.9 }}
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
-                            transition={{ duration: 0.5, delay: (idx % 4) * 0.1 }}
+                            transition={{ duration: 0.6, delay: Math.min((idx % 4) * 0.1, 0.12)}}
                             className="relative aspect-square rounded-2xl overflow-hidden shadow-md group border border-accent/20"
                         >
                             <Image

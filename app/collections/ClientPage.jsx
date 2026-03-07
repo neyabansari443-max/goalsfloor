@@ -96,7 +96,7 @@ function MagneticCard({ category, optimizedImageUrl }) {
                 <motion.div
                     className="absolute inset-0 z-0 origin-center"
                     animate={{ scale: isHovered ? 1.08 : 1 }}
-                    transition={{ duration: 0.8, ease: [0.25, 1, 0.5, 1] }}
+                    transition={{ duration: 0.6, ease: [0.25, 1, 0.5, 1] }}
                 >
                     <Image
                         src={optimizedImageUrl}
@@ -121,19 +121,19 @@ function MagneticCard({ category, optimizedImageUrl }) {
                 <motion.div
                     className="absolute inset-x-0 bottom-0 h-3/4 z-10 bg-gradient-to-t from-black/95 via-black/50 to-transparent"
                     animate={{ opacity: isHovered ? 1 : 0.8 }}
-                    transition={{ duration: 0.4 }}
+                    transition={{ duration: 0.6 }}
                 />
                 <motion.div
                     className="absolute inset-0 z-10 bg-black/10"
                     animate={{ backgroundColor: isHovered ? "rgba(0,0,0,0)" : "rgba(0,0,0,0.1)" }}
-                    transition={{ duration: 0.4 }}
+                    transition={{ duration: 0.6 }}
                 />
 
                 {/* Bold Text Showcase */}
                 <motion.div
                     className="relative z-20 p-6 md:p-8"
                     animate={{ y: isHovered ? -8 : 0 }}
-                    transition={{ duration: 0.5, ease: [0.25, 1, 0.5, 1] }}
+                    transition={{ duration: 0.6, ease: [0.25, 1, 0.5, 1] }}
                 >
                     <h2 className="text-2xl md:text-3xl lg:text-4xl font-serif font-bold text-[#D4AF37] mb-2 drop-shadow-[0_4px_8px_rgba(0,0,0,0.8)] tracking-wide">
                         {category.name}
@@ -178,8 +178,8 @@ export default function CollectionsPage() {
             scale: 1,
             rotate: 0,
             transition: {
-                duration: 0.85,
-                delay: (index % 6) * 0.08,
+                duration: 0.6,
+                delay: Math.min((index % 6) * 0.08, 0.12),
                 ease: [0.22, 1, 0.36, 1]
             }
         })
@@ -197,14 +197,14 @@ export default function CollectionsPage() {
                     hidden: { opacity: 0 },
                     visible: {
                         opacity: 1,
-                        transition: { staggerChildren: 0.2 }
+                        transition: { staggerChildren: 0.1 }
                     }
                 }}
             >
                 <motion.span
                     variants={{
                         hidden: { opacity: 0, y: 20, letterSpacing: "0.1em" },
-                        visible: { opacity: 1, y: 0, letterSpacing: "0.2em", transition: { duration: 0.8, ease: "easeOut" } }
+                        visible: { opacity: 1, y: 0, letterSpacing: "0.2em", transition: { duration: 0.6, ease: "easeOut" } }
                     }}
                     className="text-accent text-sm font-bold uppercase mb-4 block"
                 >
@@ -215,7 +215,7 @@ export default function CollectionsPage() {
                     <motion.h1
                         variants={{
                             hidden: { opacity: 0, y: "100%" },
-                            visible: { opacity: 1, y: 0, transition: { duration: 1, ease: [0.25, 1, 0.5, 1] } }
+                            visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.25, 1, 0.5, 1] } }
                         }}
                         className="text-5xl md:text-6xl font-serif text-foreground dark:text-white mb-6"
                     >
@@ -226,7 +226,7 @@ export default function CollectionsPage() {
                 <motion.p
                     variants={{
                         hidden: { opacity: 0, y: 20 },
-                        visible: { opacity: 1, y: 0, transition: { duration: 0.8, delay: 0.2, ease: "easeOut" } }
+                        visible: { opacity: 1, y: 0, transition: { duration: 0.6, delay: 0.12, ease: "easeOut" } }
                     }}
                     className="text-foreground/65 dark:text-white/60 max-w-2xl mx-auto text-lg md:text-xl"
                 >

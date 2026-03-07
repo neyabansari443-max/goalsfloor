@@ -46,7 +46,7 @@ export default function WPCBaffleCeilingPage() {
                     <motion.div
                         initial={{ opacity: 0, scale: 0.9, filter: "blur(10px)" }}
                         animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
-                        transition={{ duration: 1, ease: "easeOut" }}
+                        transition={{ duration: 0.6, ease: "easeOut" }}
                         className="py-2 px-6 rounded-full border border-accent bg-black/30 dark:bg-black/50 backdrop-blur-md mb-4 inline-block text-accent uppercase tracking-[0.2em] text-xs md:text-sm font-bold shadow-xl"
                     >
                         Acoustic Wood Ceilings
@@ -54,7 +54,7 @@ export default function WPCBaffleCeilingPage() {
                     <motion.h1
                         initial={{ opacity: 0, y: 30 }}
                         animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 1, delay: 0.2, ease: "easeOut" }}
+                        transition={{ duration: 0.6, delay: 0.12, ease: "easeOut" }}
                         className="text-5xl sm:text-7xl md:text-8xl font-serif text-neutral-900 dark:text-white uppercase tracking-tight leading-[1]"
                     >
                         {data.name}
@@ -62,7 +62,7 @@ export default function WPCBaffleCeilingPage() {
                     <motion.p
                         initial={{ opacity: 0, y: 30 }}
                         animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 1, delay: 0.4, ease: "easeOut" }}
+                        transition={{ duration: 0.6, delay: 0.12, ease: "easeOut" }}
                         className="hidden md:block mt-6 text-lg sm:text-xl text-neutral-800 dark:text-stone-200/90 font-light max-w-2xl leading-relaxed"
                     >
                         {data.description}
@@ -76,7 +76,7 @@ export default function WPCBaffleCeilingPage() {
                     initial={{ opacity: 0, y: 40 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true, amount: 0.2 }}
-                    transition={{ duration: 0.8, ease: "easeOut" }}
+                    transition={{ duration: 0.6, ease: "easeOut" }}
                     className="bg-white/90 dark:bg-neutral-900/90 backdrop-blur-xl border border-accent/60 p-6 sm:p-10 md:p-14 rounded-[2rem] shadow-2xl relative overflow-hidden"
                 >
                     <div className="absolute -top-32 -right-32 w-64 h-64 bg-accent/20 rounded-full blur-[80px]" />
@@ -103,7 +103,7 @@ export default function WPCBaffleCeilingPage() {
                             initial={{ opacity: 0, y: 40 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true, amount: 0.2 }}
-                            transition={{ duration: 0.7, delay: index * 0.15, ease: "easeOut" }}
+                            transition={{ duration: 0.6, delay: Math.min(index * 0.15, 0.12), ease: "easeOut" }}
                             className="group relative bg-white dark:bg-[#121212] rounded-[2rem] p-6 md:p-8 border border-accent/60 overflow-hidden hover:shadow-xl transition-all block min-h-[250px] flex flex-col justify-end"
                         >
                             <div className="absolute top-0 right-0 w-32 h-32 bg-stone-200 dark:bg-stone-800 rounded-bl-[100px] transition-transform duration-500 origin-top-right group-hover:scale-110" />
@@ -129,7 +129,7 @@ export default function WPCBaffleCeilingPage() {
                     initial={{ opacity: 0, scale: 0.95 }}
                     whileInView={{ opacity: 1, scale: 1 }}
                     viewport={{ once: true }}
-                    transition={{ duration: 1 }}
+                    transition={{ duration: 0.6 }}
                     className="relative w-full h-[400px] md:h-[500px] rounded-[3rem] overflow-hidden border border-accent/60 shadow-xl group"
                 >
                     <Image src={img3} alt="WPC Baffle Application" fill className="object-cover group-hover:scale-105 transition-transform duration-[2s]" />
@@ -139,7 +139,7 @@ export default function WPCBaffleCeilingPage() {
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            transition={{ delay: 0.3 }}
+                            transition={{ delay: 0.12 }}
                             className="text-3xl md:text-5xl font-serif text-white mb-4"
                         >
                             Architectural Rhythm
@@ -148,7 +148,7 @@ export default function WPCBaffleCeilingPage() {
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            transition={{ delay: 0.5 }}
+                            transition={{ delay: 0.12 }}
                             className="text-white/80 text-lg md:text-xl leading-relaxed font-light"
                         >
                             Structured linear depth that redefines high-end ceilings, perfect for creating dynamic visual flows in commercial and residential spaces.
@@ -167,7 +167,7 @@ export default function WPCBaffleCeilingPage() {
                         initial={{ opacity: 0, x: -40 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true, amount: 0.3 }}
-                        transition={{ duration: 0.8 }}
+                        transition={{ duration: 0.6 }}
                         className="bg-stone-50/50 dark:bg-white/[0.03] border border-accent/60 shadow-lg dark:shadow-none p-6 sm:p-8 md:p-12 rounded-[2rem] relative overflow-hidden flex flex-col justify-center"
                     >
                         <h2 className="text-3xl md:text-4xl font-serif mb-8 flex items-center gap-4">
@@ -193,7 +193,7 @@ export default function WPCBaffleCeilingPage() {
                         initial={{ opacity: 0, x: 40 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true, amount: 0.3 }}
-                        transition={{ duration: 0.8, delay: 0.2 }}
+                        transition={{ duration: 0.6, delay: 0.12 }}
                         className="bg-stone-50/50 dark:bg-white/[0.03] border border-accent/60 shadow-lg dark:shadow-none p-6 sm:p-8 md:p-12 rounded-[2rem] relative overflow-hidden flex flex-col justify-center"
                     >
                         <div className="absolute -bottom-20 -left-20 w-64 h-64 bg-accent/20 rounded-full blur-[80px]" />
@@ -237,7 +237,7 @@ export default function WPCBaffleCeilingPage() {
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            transition={{ duration: 0.4, delay: index * 0.1 }}
+                            transition={{ duration: 0.6, delay: Math.min(index * 0.1, 0.12)}}
                             className="bg-white dark:bg-[#121212] border border-accent/60 rounded-2xl overflow-hidden shadow-sm hover:border-accent transition-colors"
                         >
                             <button

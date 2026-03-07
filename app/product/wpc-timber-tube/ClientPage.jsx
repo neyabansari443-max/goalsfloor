@@ -41,7 +41,7 @@ export default function WPCTimberTubePage() {
                         <motion.div
                             initial={{ opacity: 0, y: 30 }}
                             animate={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.8 }}
+                            transition={{ duration: 0.6 }}
                             className="inline-block px-4 py-1.5 rounded-full border border-accent bg-accent/5 dark:bg-accent/10 text-accent text-xs font-bold tracking-[0.2em] uppercase mb-8 shadow-sm backdrop-blur-sm"
                         >
                             Architectural Lines
@@ -49,7 +49,7 @@ export default function WPCTimberTubePage() {
                         <motion.h1
                             initial={{ opacity: 0, y: 30 }}
                             animate={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.8, delay: 0.2 }}
+                            transition={{ duration: 0.6, delay: 0.12 }}
                             className="text-4xl sm:text-6xl md:text-7xl font-serif text-neutral-900 dark:text-white leading-[1.1] mb-6 md:mb-8 uppercase tracking-tight break-words"
                         >
                             {data.name}
@@ -57,7 +57,7 @@ export default function WPCTimberTubePage() {
                         <motion.p
                             initial={{ opacity: 0, y: 30 }}
                             animate={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.8, delay: 0.4 }}
+                            transition={{ duration: 0.6, delay: 0.12 }}
                             className="text-lg md:text-xl text-neutral-700 dark:text-neutral-300 font-light leading-relaxed mb-10"
                         >
                             {data.description}
@@ -65,7 +65,7 @@ export default function WPCTimberTubePage() {
                         <motion.div
                             initial={{ opacity: 0, y: 30 }}
                             animate={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.8, delay: 0.6 }}
+                            transition={{ duration: 0.6, delay: 0.12 }}
                             className="flex gap-4"
                         >
                             <button onClick={() => window.scrollTo({ top: window.innerHeight, behavior: "smooth" })} className="px-8 py-4 bg-accent text-white rounded-full font-medium hover:bg-accent/90 transition-colors shadow-lg shadow-accent/20 flex items-center gap-2">
@@ -80,7 +80,7 @@ export default function WPCTimberTubePage() {
                     <motion.div
                         initial={{ opacity: 0, scale: 0.95 }}
                         animate={{ opacity: 1, scale: 1 }}
-                        transition={{ duration: 1.2, ease: "easeOut" }}
+                        transition={{ duration: 0.6, ease: "easeOut" }}
                         className="w-full h-full relative rounded-[3rem] lg:rounded-b-none lg:rounded-[3rem] overflow-hidden shadow-2xl border border-accent/60"
                         style={{ transformOrigin: "top right" }}
                     >
@@ -103,7 +103,7 @@ export default function WPCTimberTubePage() {
                         initial={{ opacity: 0, x: -40 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true, amount: 0.2 }}
-                        transition={{ duration: 0.8 }}
+                        transition={{ duration: 0.6 }}
                         className="lg:col-span-5 space-y-6 text-lg md:text-xl text-neutral-800 dark:text-neutral-300 font-light leading-relaxed pt-8 lg:sticky lg:top-32"
                     >
                         <h2 className="text-3xl md:text-4xl font-serif text-neutral-900 dark:text-white mb-8 border-l-2 border-accent pl-6 bg-white/50 dark:bg-black/50 p-4 rounded-r-3xl border border-y-accent/20 border-r-accent/20 shadow-sm">
@@ -122,7 +122,7 @@ export default function WPCTimberTubePage() {
                                 initial={{ opacity: 0, y: 40 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true, amount: 0.2 }}
-                                transition={{ duration: 0.7, delay: index * 0.15 }}
+                                transition={{ duration: 0.6, delay: Math.min(index * 0.15, 0.12)}}
                                 className="bg-white/80 dark:bg-[#121212]/80 backdrop-blur-xl rounded-[2rem] p-6 sm:p-8 border border-accent/60 shadow-lg hover:shadow-2xl hover:border-accent transition-all group flex flex-col justify-between relative overflow-hidden min-h-[300px] h-auto"
                             >
                                 <div className="absolute top-0 right-0 w-32 h-32 bg-accent/5 rounded-bl-[100px] transition-transform duration-500 origin-top-right group-hover:scale-125" />
@@ -149,7 +149,7 @@ export default function WPCTimberTubePage() {
                     initial={{ opacity: 0, y: 40 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
-                    transition={{ duration: 1 }}
+                    transition={{ duration: 0.6 }}
                     className="relative w-full h-[350px] sm:h-[450px] md:h-[600px] rounded-[3rem] overflow-hidden border border-accent/60 shadow-2xl group"
                 >
                     <Image src={img3} alt="Tubular Design Feature" fill className="object-cover group-hover:scale-105 transition-transform duration-[2s]" />
@@ -174,7 +174,7 @@ export default function WPCTimberTubePage() {
                         initial={{ opacity: 0, x: -40 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true, amount: 0.3 }}
-                        transition={{ duration: 0.8 }}
+                        transition={{ duration: 0.6 }}
                         className="bg-stone-50/50 dark:bg-white/[0.03] border border-accent/60 shadow-lg dark:shadow-none p-6 sm:p-8 md:p-12 rounded-[2rem] relative overflow-hidden flex flex-col justify-center"
                     >
                         <h2 className="text-3xl md:text-4xl font-serif mb-8 flex items-center gap-4">
@@ -200,7 +200,7 @@ export default function WPCTimberTubePage() {
                         initial={{ opacity: 0, x: 40 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true, amount: 0.3 }}
-                        transition={{ duration: 0.8, delay: 0.2 }}
+                        transition={{ duration: 0.6, delay: 0.12 }}
                         className="bg-stone-50/50 dark:bg-white/[0.03] border border-accent/60 shadow-lg dark:shadow-none p-6 sm:p-8 md:p-12 rounded-[2rem] relative overflow-hidden flex flex-col justify-center"
                     >
                         <div className="absolute -bottom-20 -left-20 w-64 h-64 bg-accent/20 rounded-full blur-[80px]" />
@@ -244,7 +244,7 @@ export default function WPCTimberTubePage() {
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            transition={{ duration: 0.4, delay: index * 0.1 }}
+                            transition={{ duration: 0.6, delay: Math.min(index * 0.1, 0.12)}}
                             className="bg-white dark:bg-[#121212] border border-accent/60 rounded-2xl overflow-hidden shadow-sm hover:border-accent transition-colors"
                         >
                             <button
